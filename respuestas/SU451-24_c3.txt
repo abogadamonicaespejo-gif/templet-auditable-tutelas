@@ -1,0 +1,157 @@
+CRITERIO: LC
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "La Sala Plena estima que este caso supera el requisito de legitimación en la causa por activa, pues la acción de tutela fue presentada por la sociedad MADIAUTOS, la cual resultó vencida en el proceso civil que la antecedió."
+PASAJE: "la Sala Plena considera que este criterio está acreditado respecto de la Sala de Casación Civil de la Corte Suprema de Justicia, que fue la autoridad que profirió la Sentencia del 16 de diciembre de 2022, contra la cual se promovió la acción de tutela."
+UBICACIÓN: Fundamentos 112 y 114 (Consideraciones, C)
+NOTA: La tutela se dirige contra una sola providencia, la sentencia de casación del 16 de diciembre de 2022 de la Sala de Casación Civil de la Corte Suprema de Justicia. La determinación cubre la legitimación por activa y por pasiva.
+
+---
+
+CRITERIO: RG1
+DETERMINACIÓN: no cumple
+NIVEL: T
+PASAJE: "la Sala Plena de esta Corte estima que la presente tutela no reúne los elementos necesarios para considerar que el debate que se propone en ella tiene relevancia constitucional."
+PASAJE: "la Sala Plena de esta Corporación advierte que la presente acción de tutela no cumple con el criterio de procedencia de relevancia constitucional."
+UBICACIÓN: Fundamentos 128 a 143 (Consideraciones, C)
+NOTA: La Corte aplicó un examen más estricto por tratarse de una providencia de una alta corte. Fundó la determinación en cinco motivos: (i) debate legal sobre el artículo 344 de la Ley 1564 de 2012; (ii) controversia eminentemente económica; (iii) el debate no conlleva definir el contenido, alcance y goce de los derechos al debido proceso y de acceso a la administración de justicia; (iv) el estudio de fondo equivaldría a una tercera instancia; (v) posible origen en hechos adversos atribuibles al accionante. La parte accionante había alegado relevancia constitucional (fundamentos 61, 62 y 95) y la Corte no acogió ese planteamiento.
+ALERTA: (1) El fundamento 139 formula el motivo (v) de manera condicional: "podría considerarse que la tutela se pudo haber originado en hechos adversos atribuibles al accionante". (2) El magistrado ponente presentó aclaración de voto sobre el motivo económico: considera que una controversia económica no basta, de entrada, para descartar la relevancia constitucional.
+
+---
+
+CRITERIO: RG2
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "La Sala Plena de esta Corte estima que el presente asunto cumple con el criterio de subsidiariedad, por cuanto la tutela instaurada por MADIAUTOS se formuló contra una sentencia que profirió la Corte Suprema de Justicia, en sede de casación."
+PASAJE: "En consecuencia, no hay otros medios judiciales que la Constitución o la ley consagren para lograr la protección de los derechos fundamentales de la sociedad accionante."
+UBICACIÓN: Fundamento 115 (Consideraciones, C)
+NOTA: La Corte examinó el recurso extraordinario de revisión y concluyó que ninguna causal se adecúa a los reparos formulados.
+
+---
+
+CRITERIO: RG3
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "La Sala Plena considera que este caso cumple con el criterio de inmediatez."
+PASAJE: "MADIAUTOS presentó su acción de tutela el 26 de mayo de 2023, menos de seis meses después de que se hubiera proferido la sentencia que se cuestiona."
+UBICACIÓN: Fundamento 116 (Consideraciones, C)
+
+---
+
+CRITERIO: RG4
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "En este caso se supera esta exigencia pues la tutela apunta a demostrar que el estudio que efectuó la Sala de Casación Civil sobre la demanda de casación comportó un rigor desproporcionado, el cual se materializa en un exceso ritual manifiesto que se tradujo en la transgresión de sus derechos fundamentales al debido proceso y de acceso a la administración de justicia de MADIAUTOS."
+UBICACIÓN: Fundamento 117 (Consideraciones, C)
+NOTA: La Corte se refirió a la irregularidad procesal alegada (defecto procedimental por exceso ritual manifiesto). No se pronunció sobre este requisito respecto del defecto fáctico.
+ALERTA: La Corte resolvió el criterio a partir de lo que "apunta a demostrar" la tutela, sin pronunciarse sobre si la irregularidad existió. Más adelante, en el fundamento 134, afirmó que la sentencia de casación sí estudió los cargos primero y segundo.
+
+---
+
+CRITERIO: RG5
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "Esta Sala considera que la tutela refiere de manera razonable y clara los hechos que estima vulneradores de los derechos fundamentales invocados."
+UBICACIÓN: Fundamento 118 (Consideraciones, C)
+NOTA: La Corte resumió lo alegado: defecto procedimental y defecto fáctico, y los derechos al debido proceso y de acceso a la administración de justicia. La providencia no se pronuncia sobre si lo alegado fue planteado en el proceso judicial previo.
+
+---
+
+CRITERIO: RG6
+DETERMINACIÓN: cumple
+NIVEL: I
+PASAJE: "Esta acción de tutela no cuestiona una orden impartida en un fallo de tutela, proferido por una autoridad de la jurisdicción constitucional, como tampoco controvierte una sentencia de constitucionalidad emitida por esta Corte."
+UBICACIÓN: Fundamento 119 (Consideraciones, C)
+NOTA: La Corte no usa la expresión "cumple". La determinación resulta de afirmar que la providencia atacada no es una sentencia de tutela ni de constitucionalidad.
+
+---
+
+CRITERIO: CE1
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no aplica
+NOTA: La parte accionante no alegó este defecto y la Corte no se pronunció sobre él.
+
+---
+
+CRITERIO: CE2
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "como es necesario que concurran todos los requisitos de procedibilidad para adelantar un estudio de fondo, no hay lugar al estudio de mérito de la tutela."
+UBICACIÓN: Fundamento 143 (Consideraciones, C)
+NOTA: La parte accionante alegó defecto procedimental por exceso ritual manifiesto (fundamentos 52, 56, 57 y 104). La Corte no lo examinó porque declaró improcedente la tutela por falta de relevancia constitucional.
+ALERTA: En el análisis de RG1 (fundamentos 134 y 138) la Corte hizo consideraciones sobre la actuación de la Sala de Casación Civil y sobre este defecto. Lo hizo solo para efectos de relevancia constitucional, no como determinación sobre la causal.
+
+---
+
+CRITERIO: CE3
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "como es necesario que concurran todos los requisitos de procedibilidad para adelantar un estudio de fondo, no hay lugar al estudio de mérito de la tutela."
+UBICACIÓN: Fundamento 143 (Consideraciones, C)
+NOTA: La parte accionante alegó defecto fáctico por indebida valoración probatoria (fundamentos 52, 59, 60 y 104). La Corte no lo examinó porque declaró improcedente la tutela por falta de relevancia constitucional.
+ALERTA: En el fundamento 136 la Corte afirmó que la Sala de Casación Civil "constató, en su autonomía e independencia, que esa valoración era razonable y fundada". Lo hizo solo para efectos de relevancia constitucional, no como determinación sobre la causal.
+
+---
+
+CRITERIO: CE4
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no aplica
+NOTA: La parte accionante no alegó este defecto. El fundamento 125 menciona el "defecto sustantivo" solo de manera general, al describir la dificultad de acreditar la relevancia constitucional, sin aplicarlo al caso.
+
+---
+
+CRITERIO: CE5
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no aplica
+NOTA: La parte accionante no alegó este defecto y la Corte no se pronunció sobre él.
+
+---
+
+CRITERIO: CE6
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no aplica
+NOTA: La parte accionante no alegó este defecto y la Corte no se pronunció sobre él.
+
+---
+
+CRITERIO: CE7
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no aplica
+NOTA: La parte accionante no alegó este defecto y la Corte no se pronunció sobre él.
+
+---
+
+CRITERIO: CE8
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no aplica
+NOTA: La parte accionante no alegó este defecto y la Corte no se pronunció sobre él.
+
+---
+
+CRITERIO: DECISIÓN
+PASAJE: "REVOCAR la Sentencia de tutela proferida el 1 de agosto de 2023, por la Sala de Casación Penal de la Corte Suprema de Justicia, que confirmó la Sentencia del 14 de junio de 2023, expedida por la Sala de Casación Laboral de la misma Corporación, mediante la cual negó la tutela formulada por la parte accionante. En su lugar, DECLARAR la improcedencia de la acción de tutela."
+PASAJE: "Por Secretaría General de esta Corporación, LÍBRENSE las comunicaciones de que trata el artículo 36 del Decreto 2591 de 1991."
+UBICACIÓN: Parte resolutiva, numerales PRIMERO y SEGUNDO (III. Decisión)
+NOTA: La Corte revocó los fallos de instancia, que habían negado el amparo, y declaró la improcedencia.
+ALERTA: Hay una aclaración de voto del magistrado Jorge Enrique Ibáñez Najar. Comparte la decisión sobre la falta de relevancia constitucional, pero sostiene que una controversia económica no basta para descartar esa relevancia de entrada.
+
+---
+
+RESERVADO A LA PERSONA
+1. ¿Es acertado que la Corte haya tratado la naturaleza económica de la controversia como motivo para negar la relevancia constitucional, a la luz de la aclaración de voto?
+2. ¿Es consistente que la Corte declarara cumplido el requisito de irregularidad procesal decisiva (RG4) y a la vez negara la relevancia constitucional (RG1) con base en que la Sala de Casación Civil sí estudió los cargos?
+3. ¿Es adecuado el cierre de la Corte sobre las causales específicas (CE2 y CE3), que no examinó, frente a los comentarios que hizo sobre la actuación de la Sala de Casación Civil al analizar la relevancia constitucional?
+4. ¿Cuál es el peso del motivo de "hechos adversos atribuibles al accionante" dentro del razonamiento, dado que se formuló de manera condicional?
+5. ¿Qué alcance tiene la decisión de revocar los fallos de instancia que negaron el amparo para declarar la improcedencia?

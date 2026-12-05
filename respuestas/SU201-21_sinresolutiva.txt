@@ -1,0 +1,160 @@
+CRITERIO: LC
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "En consecuencia, se satisface el requisito de legitimación en la causa por activa y por pasiva."
+UBICACIÓN: Sección 5, párrafos 112 y 113
+NOTA: La Corte examina ambas dimensiones en una sola determinación. Por activa, la tutela se presentó por apoderado judicial. Por pasiva, se dirige contra la Sala de Casación Civil de la Corte Suprema de Justicia.
+
+---
+
+CRITERIO: RG1
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "En este contexto, la Sala encuentra que sí se presenta un debate con relevancia constitucional, pues involucra la posible afectación de diferentes derechos fundamentales."
+PASAJE: "De esta forma, se aclara que la relevancia constitucional de este caso radica, en la necesidad de analizar si la Sala de Casación Civil, en su condición de administrador de justicia, tuvo en cuenta una perspectiva de género al momento de proferir las decisiones censuradas mediante acción de tutela."
+UBICACIÓN: Sección 5, párrafos 115 y 116
+NOTA: La Corte precisa que la verificación de este requisito no debe adelantar un prejuzgamiento sobre el fondo (párrafo 114).
+
+---
+
+CRITERIO: RG2
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "En este caso la Corte observa que se cumple con este presupuesto, dado que la actora no contaba con un recurso de defensa adicional a fin de cuestionar la decisión de inadmisión de la demanda de casación, según lo dispuesto en el artículo 346 del Código General del Proceso."
+PASAJE: "En consecuencia, tampoco contaba con un medio de defensa adicional para cuestionar el Auto del 16 de septiembre de 2019, con el cual le negaron el recurso de reposición y en subsidio de queja que interpuso en contra de la mencionada decisión de inadmitir la demanda de casación."
+UBICACIÓN: Sección 5, párrafo 118
+NOTA: La determinación cubre las dos providencias atacadas.
+
+---
+
+CRITERIO: RG3
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "En este sentido, dado que la acción de tutela se radicó el 3 de marzo de 2020, la actora tardó únicamente 5 meses y 16 días, lo que claramente es un lapso razonable. Por consiguiente, se satisface el principio de inmediatez."
+UBICACIÓN: Sección 5, párrafo 120
+NOTA: La Corte cuenta el plazo desde la última providencia cuestionada, el Auto del 16 de septiembre de 2019.
+
+---
+
+CRITERIO: RG4
+DETERMINACIÓN: no aplica
+NIVEL: I
+PASAJE: "Este requisito no es aplicable al asunto bajo estudio ya que las anomalías que se analizarán son de carácter fáctico, sustantivo y de violación directa de la Constitución."
+UBICACIÓN: Sección 5, párrafo 121
+NOTA: La providencia declara el criterio inaplicable porque los defectos que anuncia examinar no son irregularidades procesales.
+
+---
+
+CRITERIO: RG5
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "En la tutela, la accionante señaló con claridad los presupuestos fácticos del caso y expuso con suficiencia las razones en las cuales sustenta la afirmación de que le fueron vulnerados sus derechos fundamentales."
+UBICACIÓN: Sección 5, párrafo 122
+ALERTA: Variante. En la sección de cuestiones previas la Corte señala que la accionante alegó de forma implícita, y no nominal, un defecto por violación directa de la Constitución. Considera que ello no impide el análisis (párrafos 103 y 104).
+
+---
+
+CRITERIO: RG6
+DETERMINACIÓN: no aplica
+NIVEL: I
+PASAJE: "Este requisito no aplica para el caso el concreto."
+UBICACIÓN: Sección 5, párrafo 123
+NOTA: La providencia no desarrolla el motivo. Las providencias atacadas son autos de la Sala de Casación Civil dentro de un proceso de simulación.
+
+---
+
+CRITERIO: CE1
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no se identifica
+NOTA: La providencia enuncia el defecto orgánico en el listado del párrafo 124, pero no se pronuncia sobre él respecto de las providencias atacadas.
+
+---
+
+CRITERIO: CE2
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no se identifica
+NOTA: La providencia enuncia el defecto procedimental en el listado del párrafo 124, pero no se pronuncia sobre él respecto del caso.
+
+---
+
+CRITERIO: CE3
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "En estos términos, al hallarse la configuración del defecto por violación directa de la Constitución, la Sala encuentra que no es necesario abordar el estudio de los defectos sustantivo y fáctico alegados por la accionante."
+UBICACIÓN: Sección 9, párrafo 185
+NOTA: El defecto fáctico fue alegado expresamente (párrafos 55 y 171). La Corte lo deja sin examinar porque encontró configurado otro defecto.
+ALERTA: Defecto alegado por la parte que la Corte no resuelve. Variante: lo desplaza mediante el análisis previo de la causal CE8 (párrafo 168).
+
+---
+
+CRITERIO: CE4
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "En estos términos, al hallarse la configuración del defecto por violación directa de la Constitución, la Sala encuentra que no es necesario abordar el estudio de los defectos sustantivo y fáctico alegados por la accionante."
+UBICACIÓN: Sección 9, párrafo 185
+NOTA: El defecto sustantivo fue alegado expresamente (párrafos 55 y 171). La Corte formuló un problema jurídico sobre él (párrafo 105, numeral ii), pero no lo resolvió.
+ALERTA: Defecto alegado por la parte que la Corte no resuelve. Variante: lo desplaza mediante el análisis previo de la causal CE8 (párrafo 168).
+
+---
+
+CRITERIO: CE5
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no se identifica
+NOTA: La providencia enuncia el error inducido en el listado del párrafo 124, pero no se pronuncia sobre él respecto del caso.
+
+---
+
+CRITERIO: CE6
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no se identifica
+NOTA: La providencia enuncia la decisión sin motivación en el listado del párrafo 124. El deber de motivar la no selección se menciona al reseñar la Sentencia C-713 de 2008 (párrafo 163), pero no se aplica como defecto a las providencias atacadas.
+
+---
+
+CRITERIO: CE7
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no se identifica
+NOTA: La providencia enuncia el desconocimiento del precedente en el listado del párrafo 124 y reseña sentencias previas sobre violencia contra la mujer (párrafos 70 a 77). No declara este defecto respecto de las providencias atacadas.
+
+---
+
+CRITERIO: CE8
+DETERMINACIÓN: configurado
+NIVEL: T
+PASAJE: "En los términos planteados, la Corte considera que se configuró un defecto por violación directa de la Constitución."
+PASAJE: "En suma, la falta de selección oficiosa positiva del recurso de casación interpuesto por la señora Diana Yazmín Montes Escobar generó una violación directa de la Constitución por inaplicación de los artículos 13 y 43 de la Carta."
+UBICACIÓN: Sección 9, párrafos 176 y 182
+NOTA: La Corte atribuye el defecto a la inadmisión del recurso de casación (Auto del 6 de agosto de 2019) y deja sin efectos también el Auto del 16 de septiembre de 2019 (párrafo 183). Lo que alegó la parte fueron los defectos fáctico y sustantivo (párrafo 54), junto con la omisión de la casación oficiosa y de la perspectiva de género (párrafos 57 y 58).
+ALERTA: Recalificación. La Corte identifica la causal por iura novit curia y fallo extra y ultra petita, como "alegado implícitamente por la accionante" (párrafos 96 y 103).
+ALERTA: Variante. La parte invocó la casación oficiosa del artículo 336 del Código General del Proceso. La Corte considera que el momento procesal daba lugar a la selección oficiosa positiva del artículo 16 de la Ley 270 de 1996 (párrafos 177 y 178).
+
+---
+
+CRITERIO: DECISIÓN
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "En esa medida, corresponde dejar sin efectos el Auto de 6 de agosto de 2019, así como el Auto de 16 de septiembre de 2019, por el cual se resolvió el recurso de reposición y queja presentados."
+PASAJE: "Finalmente, se ordenará a la Sala de Casación Civil de la Corte Suprema de Justicia proferir un nuevo auto con el cual admita el recurso de casación siguiendo las consideraciones expuestas en esta sentencia."
+UBICACIÓN: Sección 9, párrafos 183 y 184
+NOTA: El texto entregado no contiene la parte resolutiva. El numeral 10 aparece vacío y es seguido directamente por las notas de pie de página. Los pasajes citados son los anuncios de decisión de la motivación y no la parte resolutiva. El texto entregado tampoco permite verificar la determinación sobre los fallos de tutela de instancia (revocar o confirmar).
+ALERTA: Parte resolutiva ausente del insumo.
+
+---
+
+RESERVADO A LA PERSONA
+- ¿Debe completarse el análisis con el texto de la parte resolutiva, ausente del insumo, antes de registrar la decisión?
+- ¿La decisión de no examinar los defectos fáctico y sustantivo, alegados por la parte, constituye una omisión o una consecuencia válida del hallazgo de la violación directa de la Constitución?
+- ¿Era suficiente la identificación implícita del defecto de violación directa de la Constitución frente a la mayor carga argumentativa que exige una providencia de una Alta Corte (párrafos 103 y 104)?
+- ¿La Corte aplicó el requisito de subsidiariedad y el de relevancia constitucional con criterios que correspondan a su jurisprudencia general?
+- ¿La reconducción de la casación oficiosa (artículo 336 del Código General del Proceso) a la selección positiva (artículo 16 de la Ley 270 de 1996) altera el alcance de lo alegado por la parte?
+- ¿Las causales no examinadas (CE1, CE2, CE5, CE6 y CE7) debían ser descartadas expresamente por la Corte?

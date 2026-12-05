@@ -1,0 +1,159 @@
+CRITERIO: LC
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: III. Caso concreto, numeral 1
+NOTA: La Corte no se pronuncia de forma expresa sobre la legitimación por activa ni por pasiva. Solo describe que la sociedad accionante actúa mediante apoderado judicial y que la tutela se dirige contra el Juzgado 47 Civil del Circuito de Bogotá y la Sala Civil del Tribunal Superior de Bogotá.
+
+---
+
+CRITERIO: RG1
+DETERMINACIÓN: no cumple
+NIVEL: T
+PASAJE: "Aunado a lo anterior, la Sala considera que la acción de tutela objeto de revisión no cumple con el requisito de relevancia constitucional."
+PASAJE: "no es constitucionalmente relevante la presente acción de tutela en la medida en que no se observan actuaciones judiciales ostensiblemente arbitrarias que hagan procedente la intervención del juez constitucional."
+UBICACIÓN: III. Caso concreto, numeral 1, literal b, párrafos 1.13 y 1.17
+NOTA: La Corte funda la determinación en tres razones: asunto meramente legal, patrimonial y privado; ausencia de debate sobre el contenido, alcance y goce de un derecho fundamental; y origen de la tutela en una actuación omisiva o negligente de la accionante. La parte alegó violación del debido proceso y de los principios de seguridad jurídica, confianza legítima, respeto al precedente y cosa juzgada.
+ALERTA: La Corte examina este requisito después de la subsidiariedad y de haberla declarado incumplida. Una de las tres razones (la negligencia de la accionante por no interponer casación) reitera el fundamento de la subsidiariedad. La parte resolutiva solo menciona la subsidiariedad.
+
+---
+
+CRITERIO: RG2
+DETERMINACIÓN: no cumple
+NIVEL: T
+PASAJE: "para la Sala Séptima de Revisión no cabe duda acerca de que la presente acción de tutela no cumple con el requisito de subsidiariedad."
+PASAJE: "la Sala reitera que el recurso extraordinario de casación constituía el mecanismo de defensa idóneo y eficaz para que Conexcel controvirtiera las supuestas irregularidades de la sentencia de segunda instancia emitida por la Sala Civil del Tribunal Superior de Bogotá."
+PASAJE: "en el presente caso se descarta la existencia de un perjuicio irremediable en razón a que Conexcel no argumentó cuál era la inminencia del perjuicio ni su gravedad."
+UBICACIÓN: III. Caso concreto, numeral 1, literal a, párrafos 1.3, 1.11 y 1.12
+NOTA: La accionante alegó en la impugnación que agotar la casación era una carga desproporcionada por falta de recursos económicos. La Corte lo rechazó así: "en el expediente no obra ninguna prueba relevante que acredite la supuesta falta de recursos económicos para adelantar el trámite de casación." (párrafo 1.5).
+ALERTA: El análisis de la casación se refiere expresamente a la sentencia de segunda instancia del Tribunal. La providencia no contiene un pronunciamiento separado sobre la sentencia de primera instancia del Juzgado 47, y la determinación se registra como común a las dos providencias.
+
+---
+
+CRITERIO: RG3
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: III. Caso concreto, numeral 1, párrafo 1.18
+NOTA: La Corte transcribe el requisito de inmediatez al enumerar los requisitos generales (II.3.5), pero no lo aplica al caso y declara que no seguirá estudiando los demás.
+
+---
+
+CRITERIO: RG4
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: III. Caso concreto, numeral 1, párrafo 1.18
+NOTA: La Corte transcribe el requisito (II.3.5) pero no lo aplica al caso.
+
+---
+
+CRITERIO: RG5
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: III. Caso concreto, numeral 1, párrafo 1.18
+NOTA: La Corte transcribe el requisito (II.3.5) pero no lo aplica al caso.
+
+---
+
+CRITERIO: RG6
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: III. Caso concreto, numeral 1, párrafo 1.18
+NOTA: La Corte transcribe el requisito (II.3.5) pero no lo aplica al caso.
+
+---
+
+CRITERIO: CE1
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: III. Caso concreto, numeral 1, párrafo 1.18
+NOTA: La parte no alegó este defecto. La Corte se detuvo en los requisitos generales y no pasó a las causales específicas.
+
+---
+
+CRITERIO: CE2
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: III. Caso concreto, numeral 1, párrafo 1.18
+NOTA: La parte no alegó este defecto. La Corte se detuvo en los requisitos generales y no pasó a las causales específicas.
+
+---
+
+CRITERIO: CE3
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: III. Caso concreto, numeral 1, párrafo 1.18
+NOTA: La parte alegó este defecto: los jueces ordinarios "no valoraron el laudo arbitral del 9 de mayo de 2011" (I.2.2). La Corte lo identifica como defecto alegado en II.2.1, pero no decide si se configura.
+ALERTA: Defecto alegado por la parte que la Corte no resuelve.
+
+---
+
+CRITERIO: CE4
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: III. Caso concreto, numeral 1, párrafo 1.18
+NOTA: La parte no alegó este defecto. La Corte se detuvo en los requisitos generales y no pasó a las causales específicas.
+
+---
+
+CRITERIO: CE5
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: III. Caso concreto, numeral 1, párrafo 1.18
+NOTA: La parte no alegó este defecto. La Corte se detuvo en los requisitos generales y no pasó a las causales específicas.
+
+---
+
+CRITERIO: CE6
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: III. Caso concreto, numeral 1, párrafo 1.18
+NOTA: La parte no alegó este defecto. La Corte se detuvo en los requisitos generales y no pasó a las causales específicas.
+
+---
+
+CRITERIO: CE7
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: III. Caso concreto, numeral 1, párrafo 1.18
+NOTA: La parte alegó este defecto: las autoridades judiciales no respetaron "la fuerza vinculante de las decisiones anteriores proferidas para dirimir el mismo conflicto entre las partes" (I.2.2, precedente horizontal contenido en el laudo arbitral). La Corte lo identifica como defecto alegado en II.2.1, pero no decide si se configura.
+ALERTA: Defecto alegado por la parte que la Corte no resuelve.
+
+---
+
+CRITERIO: CE8
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: III. Caso concreto, numeral 1, párrafo 1.18
+NOTA: La parte no alegó este defecto. La Corte se detuvo en los requisitos generales y no pasó a las causales específicas.
+
+---
+
+CRITERIO: DECISIÓN
+PASAJE: "CONFIRMAR las sentencias de tutela dictadas por la Sala de Casación Civil de la Corte Suprema de Justicia el 16 de julio de 2020 y Sala de Casación Laboral de la Corte Suprema de Justicia el 20 de septiembre del mismo año, que declararon la improcedencia de la acción de tutela de la referencia por no cumplir el requisito de subsidiariedad."
+PASAJE: "Por Secretaría General, LÍBRENSE las comunicaciones de que trata el artículo 36 del Decreto 2591 de 1991."
+UBICACIÓN: III. Decisión, numerales PRIMERO y SEGUNDO
+NOTA: La providencia registra "Con salvamento de voto" bajo el nombre del magistrado Alberto Rojas Ríos. No incluye el texto del salvamento.
+ALERTA: La parte resolutiva solo menciona la subsidiariedad como fundamento, aunque la parte motiva también declara incumplida la relevancia constitucional.
+
+---
+
+RESERVADO A LA PERSONA
+- ¿La determinación sobre subsidiariedad debe entenderse extendida a la sentencia de primera instancia del Juzgado 47, cuando el análisis de la casación se refiere solo a la sentencia de segunda instancia del Tribunal?
+- ¿Debe darse alguna consecuencia a que la Corte examine la relevancia constitucional después de declarar incumplida la subsidiariedad y de afirmar que no seguirá estudiando los requisitos generales?
+- ¿Cómo valorar la superposición entre el tercer criterio de relevancia constitucional (negligencia de la accionante) y el fundamento de la subsidiariedad?
+- ¿Qué relevancia tiene que la providencia no se pronuncie sobre la legitimación en la causa?
+- ¿Qué relevancia tienen las inconsistencias internas del texto entregado? El párrafo 1.1 del caso concreto menciona "CEC", el "Juzgado Cuarto Civil del Circuito de Popayán" y el "Tribunal Superior de Popayán". El párrafo 1.2 fecha la sentencia de segunda instancia de tutela el "2 de septiembre de 2020", mientras que I.6.1 la fecha el "20 de septiembre de 2020". El apartado I.5.1 fecha la impugnación el "18 de noviembre de 2019".
+- ¿Qué alcance tiene el salvamento de voto del magistrado Alberto Rojas Ríos, cuyo contenido no está en el texto entregado?
+- ¿Qué alcance tienen los defectos alegados (defecto fáctico y desconocimiento del precedente) que la Corte no resolvió de fondo?

@@ -1,0 +1,148 @@
+Advertencia previa: el texto entregado termina en el §37, en el literal (vi) de las condiciones generales de procedencia. No incluye el análisis del caso concreto ni la parte resolutiva. Las únicas determinaciones de la Corte que constan son las de los extractos de la relatoría (TEMAS-SUBTEMAS) sobre los defectos sustantivo y por desconocimiento del precedente. Por eso, los «no se examina» de abajo reflejan lo que contiene el texto entregado y no necesariamente el silencio de la Corte.
+
+---
+CRITERIO: LC
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no consta en el texto entregado
+NOTA: El §37(i) solo enuncia la condición general «que exista legitimación en la causa por activa y por pasiva». El texto no contiene su aplicación al caso. El §27 dice que la Sala de Casación Penal consideró superados los requisitos generales, pero esa es una decisión de instancia y no de la Corte Constitucional.
+ALERTA: Texto incompleto (termina en el §37).
+
+---
+CRITERIO: RG1
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no consta en el texto entregado
+NOTA: El §37(ii) enuncia el requisito y la nota 32 lo define. La parte alegó que la cuestión es de relevancia constitucional (§16(i)). No hay determinación de la Corte sobre el caso.
+ALERTA: Texto incompleto (termina en el §37).
+
+---
+CRITERIO: RG2
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no consta en el texto entregado
+NOTA: El §37(iii) enuncia el requisito. La parte alegó que agotó los medios ordinarios y extraordinarios (§16(ii)). No hay determinación de la Corte.
+ALERTA: Texto incompleto (termina en el §37).
+
+---
+CRITERIO: RG3
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no consta en el texto entregado
+NOTA: El §37(iv) enuncia el requisito. La parte alegó que la providencia se notificó el 4 de agosto de 2023 y que la tutela se presentó el 14 de noviembre de 2023 (§§15-16). La Corte no se pronuncia sobre el cumplimiento.
+ALERTA: Texto incompleto (termina en el §37).
+
+---
+CRITERIO: RG4
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no consta en el texto entregado
+NOTA: El §37(v) enuncia el requisito. La parte alegó que los defectos fueron «determinantes» (§16(iv)). No hay determinación de la Corte.
+ALERTA: Texto incompleto (termina en el §37).
+
+---
+CRITERIO: RG5
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no consta en el texto entregado
+NOTA: El §37(vi) enuncia el requisito. La parte alegó que presentó una narración detallada de los hechos (§16(v)). No hay determinación de la Corte.
+ALERTA: Texto incompleto (termina en el §37).
+
+---
+CRITERIO: RG6
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no consta en el texto entregado
+NOTA: La parte alegó que no se trata de una sentencia de tutela (§16(vi)). El texto entregado se corta antes de enunciar este requisito en el §37. La nota 28 sobre tutela contra decisiones de tutela es de reiteración jurisprudencial y no determina nada sobre el caso.
+ALERTA: Texto incompleto (termina en el §37).
+
+---
+CRITERIO: CE1
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no consta en el texto entregado
+NOTA: La parte no alegó este defecto y el texto no contiene pronunciamiento de la Corte sobre él.
+
+---
+CRITERIO: CE2
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no consta en el texto entregado
+NOTA: La parte no alegó este defecto y el texto no contiene pronunciamiento de la Corte sobre él.
+
+---
+CRITERIO: CE3
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: §35(iii) (formulación del problema jurídico)
+NOTA: La parte alegó defecto fáctico en su dimensión negativa (§17(i)). La Corte formula el problema jurídico sobre este defecto en el §35(iii), pero el texto entregado no contiene su resolución. La relatoría solo lista «DEFECTO FACTICO-Caracterización» como subtema, sin determinación.
+ALERTA: Texto incompleto. La resolución de este problema jurídico probablemente está en la parte omitida.
+
+---
+CRITERIO: CE4
+DETERMINACIÓN: configurado
+NIVEL: T
+PASAJE: "para esta Corte el defecto se configuró porque el Tribunal desconoció el contenido del artículo 23 del Código Sustantivo del Trabajo pues pese a hallar que la accionante prestó los servicios a los demandados, que lo hizo de forma personal, al ejercer como recepcionista del hotel y que por ello se le debía cancelar una remuneración, excluyó declarar sus efectos argumentando que no tenía certeza sobre el extremo final."
+PASAJE: "la existencia del vínculo contractual está probada a partir del 17 de enero de 2012, tal como lo señaló la accionante, pues en ello coinciden las partes procesales y las dos instancias del proceso ordinario laboral, sin embargo, el Tribunal accionado resolvió no declarar las consecuencias de la relación."
+UBICACIÓN: relatoría (TEMAS-SUBTEMAS), entrada «Procedencia por defecto sustantivo». El numeral de la sentencia no consta en el texto entregado.
+NOTA: Los pasajes provienen de un extracto de la relatoría, no del cuerpo de la sentencia. El problema jurídico correspondiente se formula en el §35(i).
+ALERTA: Variante. La parte alegó defecto sustantivo por contradicción entre fundamentos y decisión, errónea interpretación de la ley y falta de interpretación sistemática (§17(ii)). El extracto muestra que la Corte lo configura por desconocimiento del artículo 23 del Código Sustantivo del Trabajo, en una formulación distinta a la alegada.
+
+---
+CRITERIO: CE5
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no consta en el texto entregado
+NOTA: La parte no alegó este defecto y el texto no contiene pronunciamiento de la Corte sobre él.
+
+---
+CRITERIO: CE6
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no consta en el texto entregado
+NOTA: La parte no alegó este defecto y el texto no contiene pronunciamiento de la Corte sobre él. El §24 recoge que el juez de primera instancia de tutela consideró que el Tribunal «expuso motivadamente» su decisión, pero esa no es una determinación de la Corte Constitucional.
+
+---
+CRITERIO: CE7
+DETERMINACIÓN: configurado
+NIVEL: I
+PASAJE: "la autoridad judicial accionada consideró que, la parte demandada no demostró que la relación laboral se terminó el 23 de diciembre de 2014, aun cuando, en aplicación del precedente judicial vertical de la Corte Suprema de Justicia tenía el deber de verificar los elementos que sí estaban probados y emitir una condena minus petita... el Tribunal desconoció que tanto la relación laboral como su fecha de inicio estaban debidamente acreditadas."
+PASAJE: "quedó probado que la accionante estuvo ejerciendo funciones de recepcionista en el Hotel Burbujas al menos hasta el 19 de mayo de 2014, siendo esta la fecha última en la que la (accionante) atendió dicha visita."
+UBICACIÓN: relatoría (TEMAS-SUBTEMAS), entrada «Desconocimiento del precedente judicial». El numeral de la sentencia no consta en el texto entregado.
+NOTA: El extracto no usa de forma expresa el verbo «configuró» para esta causal. La determinación resulta de relacionar el subtema «Desconocimiento del precedente judicial», el deber de condenar minus petita y el verbo «desconoció». El problema jurídico se formula en el §35(ii).
+ALERTA: Recalificación. La parte alegó defectos fáctico y sustantivo. La Sala dice: "Si bien el accionante acude a los defectos fáctico y sustantivo, la Sala observa que su fundamentación tiene que ver también con la posible configuración del defecto por desconocimiento del precedente, lo que conlleva a adecuar el análisis bajo los lineamientos de esa causal específica" (§34). Lo funda en el principio iura novit curia.
+
+---
+CRITERIO: CE8
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no consta en el texto entregado
+NOTA: La parte no alegó este defecto y el texto no contiene pronunciamiento de la Corte sobre él.
+
+---
+CRITERIO: DECISIÓN
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no consta en el texto entregado
+NOTA: La parte resolutiva no está en el texto entregado. Los extractos de la relatoría hablan de defectos configurados, pero no se registra ninguna orden (amparo, revocatoria, reenvío) porque no hay pasaje que la ancle.
+ALERTA: Texto incompleto.
+
+---
+RESERVADO A LA PERSONA
+- ¿Debe obtenerse el texto completo de la sentencia (caso concreto y resolutivo) antes de dar por cerrado el análisis de LC, RG1 a RG6, CE3 y la decisión?
+- ¿Cómo debe tratarse un extracto de la relatoría como fuente de la determinación de la Corte, frente a un pasaje del cuerpo de la sentencia, en CE4 y CE7?
+- ¿Se considera suficiente el nivel I para CE7, dado que el extracto no emplea de forma expresa el verbo «configuró»?
+- ¿Cómo se relaciona la configuración de CE4 y CE7 con el defecto fáctico (CE3), cuya resolución no consta en el texto entregado?
+- ¿La recalificación de la causal alegada hacia el desconocimiento del precedente (§34) tiene alguna consecuencia para el análisis de los requisitos generales?

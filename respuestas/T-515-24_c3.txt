@@ -1,0 +1,160 @@
+CRITERIO: LC
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "En consecuencia, se satisface el requisito de legitimación en la causa por activa y por pasiva."
+UBICACIÓN: Consideraciones, numeral 4, §39
+NOTA: La Corte examina ambas legitimaciones en un solo párrafo. Por activa, la tutela fue presentada por apoderado con poder especial. Por pasiva, se dirige contra la Sala Civil Familia Laboral del Tribunal Superior del Distrito Judicial de Florencia.
+
+---
+
+CRITERIO: RG1
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "La Sala encuentra que se presenta un debate con interés constitucional, puesto que no se trata de un asunto meramente legal o económico, e involucra la posible afectación de diferentes derechos fundamentales, prima facie derivada de una actuación de la autoridad judicial."
+UBICACIÓN: Consideraciones, numeral 4, §40
+
+---
+
+CRITERIO: RG2
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "La Corte observa que se cumple con este presupuesto, dado que la accionante no contaba con un medio de defensa adicional a fin de cuestionar la decisión de la autoridad judicial aquí demandada"
+UBICACIÓN: Consideraciones, numeral 4, §41
+NOTA: La Corte descarta el recurso de casación por la cuantía y el recurso extraordinario de revisión porque no se evidencian sus causales.
+
+---
+
+CRITERIO: RG3
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "En este sentido, dado que la acción de tutela se radicó el 14 de noviembre de 2023, la accionante tardó menos de 4 meses, lo que claramente es un lapso razonable. Por consiguiente, se satisface el principio de inmediatez."
+UBICACIÓN: Consideraciones, numeral 4, §42
+
+---
+
+CRITERIO: RG4
+DETERMINACIÓN: no aplica
+NIVEL: I
+PASAJE: "Este requisito no se concreta en este caso porque lo que se analiza es la presunta configuración de los defectos fáctico, sustantivo y de desconocimiento del precedente, y no una irregularidad en el trámite procesal."
+UBICACIÓN: Consideraciones, numeral 4, §43
+NOTA: La Corte no declara "cumple" ni "no cumple". Indica que el requisito no corresponde al caso porque no se alega una irregularidad procesal.
+ALERTA: La Síntesis de la decisión afirma que "La Sala constató el cumplimiento de los requisitos generales de procedibilidad de la tutela contra providencia judicial". El §43 trata este requisito como no concretado y no como cumplido.
+
+---
+
+CRITERIO: RG5
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "En la tutela, la accionante señaló con claridad los presupuestos fácticos del caso y expuso con suficiencia las razones en las cuales sustenta la afirmación de que le fueron vulnerados sus derechos fundamentales."
+UBICACIÓN: Consideraciones, numeral 4, §44
+NOTA: El párrafo se refiere a los defectos fáctico y sustantivo alegados. No menciona el desconocimiento del precedente, que la Corte incorporó en el §34.
+
+---
+
+CRITERIO: RG6
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "Este requisito se cumple en el caso concreto porque, en el asunto que se examina, es evidente que la acción de tutela no se dirige contra una sentencia de tutela, sino contra una sentencia de segunda instancia proferida en un proceso ordinario de naturaleza laboral."
+UBICACIÓN: Consideraciones, numeral 4, §45
+
+---
+
+CRITERIO: CE1
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no aplica
+NOTA: La providencia solo transcribe el defecto orgánico en la lista de causales (§46). No se pronuncia sobre su configuración en este caso.
+
+---
+
+CRITERIO: CE2
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no aplica
+NOTA: La providencia solo transcribe el defecto procedimental absoluto en la lista de causales (§46). No se pronuncia sobre su configuración. El §43 trata otro asunto, la irregularidad procesal como requisito general, y no es un pronunciamiento sobre esta causal.
+
+---
+
+CRITERIO: CE3
+DETERMINACIÓN: no configurado
+NIVEL: T
+PASAJE: "Por otro lado, respecto del defecto fáctico, la Sala encuentra que no se configuró por las razones que se exponen a continuación."
+PASAJE: "Ahora bien, esta Sala encuentra que en la decisión del 2 de agosto de 2023 de la Sala Civil Familia Laboral del Tribunal Superior del Distrito Judicial de Florencia no se evidencia un defecto fáctico negativo porque, por una parte, para que ello se configure, como se explicó previamente, es necesario que el juez niegue o ignore pruebas solicitadas o que, a pesar de haberlas podido decretar no lo hace por razones injustificadas, lo cual no sucede en este caso"
+UBICACIÓN: Consideraciones, numeral 8.3, §§99 y 101
+NOTA: La Corte analiza el defecto fáctico en su dimensión negativa, que es la que alegó la accionante.
+ALERTA: La aclaración de voto del magistrado Vladimir Fernández Andrade sostiene que sí hubo defecto fáctico. Es un pronunciamiento individual y no una determinación de la Sala.
+
+---
+
+CRITERIO: CE4
+DETERMINACIÓN: configurado
+NIVEL: T
+PASAJE: "Así las cosas, para esta Corte el defecto se configuró porque el Tribunal desconoció el contenido del artículo 23 del Código Sustantivo del Trabajo pues pese a hallar que la accionante prestó los servicios a los demandados, que lo hizo de forma personal, al ejercer como recepcionista del hotel y que por ello se le debía cancelar una remuneración, excluyó declarar sus efectos argumentando que no tenía certeza sobre el extremo final."
+UBICACIÓN: Consideraciones, numeral 8.1, §85
+NOTA: La Corte registra el defecto sustantivo como autónomo respecto del desconocimiento del precedente (CE7). Lo declara configurado en la parte motiva y en la síntesis.
+ALERTA: La accionante alegó el defecto sustantivo por "una evidente contradicción entre los fundamentos y la decisión, y por errónea interpretación de la ley y por falta de interpretación sistemática de las normas" (§17). La Corte lo declara configurado por desconocimiento del artículo 23 del Código Sustantivo del Trabajo. En el §88 reconduce el argumento de las sentencias citadas por el Tribunal hacia el desconocimiento del precedente.
+
+---
+
+CRITERIO: CE5
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no aplica
+NOTA: La providencia solo transcribe el error inducido en la lista de causales (§46). No se pronuncia sobre su configuración.
+
+---
+
+CRITERIO: CE6
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no aplica
+NOTA: La providencia solo transcribe la decisión sin motivación en la lista de causales (§46). No se pronuncia sobre su configuración.
+ALERTA: En el §94 la Corte afirma que el Tribunal actuó "sin, además, justificar apropiadamente" por qué no emitía una condena minus petita. Lo hace dentro del análisis del desconocimiento del precedente (carga de justificación) y no declara configurada la causal de decisión sin motivación.
+
+---
+
+CRITERIO: CE7
+DETERMINACIÓN: configurado
+NIVEL: T
+PASAJE: "Para la Sala, las circunstancias particulares descritas previamente frente al precedente judicial fijado por la Sala de Casación Laboral de la Corte Suprema de Justicia demuestran que el Tribunal incurrió en un defecto por desconocimiento del precedente."
+PASAJE: "Así las cosas, la Corte concluye que la Sala Civil Familia Laboral del Tribunal Superior del Distrito Judicial de Florencia, accionada en este trámite, incurrió en los defectos sustantivo y desconocimiento del precedente."
+UBICACIÓN: Consideraciones, numeral 8.2, §§93 y 97
+NOTA: La Corte trata el precedente como vertical, de la Sala de Casación Laboral de la Corte Suprema de Justicia, sobre el deber de dictar condena minus petita. Cita expresamente la Sentencia SL905-2013 (§94).
+ALERTA: La accionante alegó los defectos fáctico y sustantivo. La Corte recalificó el análisis así: "Si bien el accionante acude a los defectos fáctico y sustantivo, la Sala observa que su fundamentación tiene que ver también con la posible configuración del defecto por desconocimiento del precedente, lo que conlleva a adecuar el análisis bajo los lineamientos de esa causal específica, además de las otras dos mencionadas." (§34, con fundamento en iura novit curia). La aclaración de voto del magistrado Fernández Andrade cuestiona que la accionante haya cumplido la carga argumentativa para este defecto y la aplicación de oficio de esa causal.
+
+---
+
+CRITERIO: CE8
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no aplica
+NOTA: La providencia solo transcribe la violación directa de la Constitución en la lista de causales (§46). No se pronuncia sobre su configuración. Las referencias al derecho al trabajo y a la dignidad humana (§§80 y 95) aparecen en el análisis de los defectos sustantivo y de precedente.
+
+---
+
+CRITERIO: DECISIÓN
+DETERMINACIÓN: amparo concedido (derecho fundamental al debido proceso); sentencia del Tribunal dejada sin efectos; nueva decisión ordenada
+NIVEL: T
+PASAJE: "REVOCAR los fallos proferidos en primera instancia, por la Sala de Casación Laboral de la Corte Suprema de Justicia el 27 de noviembre de 2023 y en segunda instancia por la Sala de Casación Penal de la Corte Suprema de Justicia el 15 de febrero de 2024, en virtud de los cuales se negó el amparo invocado por la señora Doris Sánchez López. En su lugar CONCEDER la protección del derecho fundamental al debido proceso por las razones expuestas en la parte motiva de la presente providencia."
+PASAJE: "DEJAR SIN EFECTOS la sentencia proferida en segunda instancia por la Sala Civil Familia Laboral del Tribunal Superior del Distrito Judicial de Florencia el 2 de agosto de 2023 dentro del proceso ordinario laboral instaurado por la señora Doris Sánchez López contra la señora Nubia Ceneth Rueda de Agudelo y los herederos determinados e indeterminados del señor Fabio Ernesto Agudelo Jiménez."
+PASAJE: "ORDENAR a la Sala Civil Familia Laboral del Tribunal Superior del Distrito Judicial de Florencia que adopte una nueva decisión en el proceso ordinario laboral instaurado por la señora Doris Sánchez López contra la señora Nubia Ceneth Rueda de Agudelo y los herederos determinados e indeterminados del señor Fabio Ernesto Agudelo Jiménez de conformidad con lo señalado en esta providencia."
+UBICACIÓN: III. Decisión, resolutivos PRIMERO, SEGUNDO y TERCERO
+NOTA: El resolutivo CUARTO ordena las comunicaciones y notificaciones. La parte motiva fija como fecha base para calcular las acreencias el 19 de mayo de 2014 (§98).
+ALERTA: El resolutivo PRIMERO concede la protección del derecho al debido proceso. La acción invocaba además la igualdad (§1), y el §94 menciona la vulneración de los derechos a la igualdad y al debido proceso.
+
+---
+
+RESERVADO A LA PERSONA
+
+1. ¿Es coherente que el §43 trate RG4 como no concretado mientras la Síntesis afirma el cumplimiento de todos los requisitos generales? ¿Corresponde clasificarlo como "no aplica" o como "cumple"?
+2. ¿Cumplió la accionante la carga argumentativa para que la Corte examinara el desconocimiento del precedente, como cuestiona la aclaración de voto, o fue legítimo el uso de iura novit curia?
+3. ¿La referencia del §94 a la falta de justificación del Tribunal equivale, en términos sustanciales, a una decisión sin motivación (CE6), o se agota en la carga argumentativa del precedente?
+4. ¿Es consistente el análisis de la Corte sobre el defecto fáctico (CE3) con su conclusión de que el Tribunal desconoció una prueba que permitía fijar una fecha final aproximada (§§83 y 97)?
+5. ¿Debió la Corte pronunciarse expresamente sobre las causales CE1, CE2, CE5, CE6 y CE8, o basta con haber examinado las alegadas y la recalificada?
+6. ¿El defecto sustantivo declarado (artículo 23 del CST) responde a lo alegado por la accionante (contradicción entre fundamentos y decisión, errónea interpretación) o corresponde a un fundamento distinto?
+7. ¿Qué alcance tiene la nueva decisión ordenada frente a los demandados distintos de la empleadora inicial, dado que la Corte no se pronuncia expresamente sobre la responsabilidad de los herederos?

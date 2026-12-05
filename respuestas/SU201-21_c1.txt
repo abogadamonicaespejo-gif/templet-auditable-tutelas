@@ -1,0 +1,160 @@
+CRITERIO: LC
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "En consecuencia, se satisface el requisito de legitimación en la causa por activa y por pasiva."
+UBICACIÓN: II. Consideraciones, numeral 5, párrafo 113
+NOTA: La Corte examina ambas legitimaciones. Por activa, la acción fue presentada por apoderado judicial en defensa de la accionante. Por pasiva, se dirige contra la Sala de Casación Civil de la Corte Suprema de Justicia, que declaró inadmisible el recurso de casación.
+
+---
+
+CRITERIO: RG1
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "En este contexto, la Sala encuentra que sí se presenta un debate con relevancia constitucional, pues involucra la posible afectación de diferentes derechos fundamentales."
+PASAJE: "De esta forma, se aclara que la relevancia constitucional de este caso radica, en la necesidad de analizar si la Sala de Casación Civil, en su condición de administrador de justicia, tuvo en cuenta una perspectiva de género al momento de proferir las decisiones censuradas mediante acción de tutela."
+UBICACIÓN: II. Consideraciones, numeral 5, párrafos 115 y 116
+NOTA: La Corte precisa que la relevancia constitucional consiste en verificar si se omitió la selección oficiosa de la demanda de casación y si se incorporó la perspectiva de género.
+
+---
+
+CRITERIO: RG2
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "En este caso la Corte observa que se cumple con este presupuesto, dado que la actora no contaba con un recurso de defensa adicional a fin de cuestionar la decisión de inadmisión de la demanda de casación, según lo dispuesto en el artículo 346 del Código General del Proceso."
+UBICACIÓN: II. Consideraciones, numeral 5, párrafo 118
+NOTA: La Corte extiende la conclusión al Auto del 16 de septiembre de 2019: "tampoco contaba con un medio de defensa adicional para cuestionar el Auto del 16 de septiembre de 2019".
+
+---
+
+CRITERIO: RG3
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "En este sentido, dado que la acción de tutela se radicó el 3 de marzo de 2020, la actora tardó únicamente 5 meses y 16 días, lo que claramente es un lapso razonable. Por consiguiente, se satisface el principio de inmediatez."
+UBICACIÓN: II. Consideraciones, numeral 5, párrafo 120
+NOTA: El plazo se cuenta desde el Auto del 16 de septiembre de 2019, última decisión cuestionada.
+
+---
+
+CRITERIO: RG4
+DETERMINACIÓN: no aplica
+NIVEL: I
+PASAJE: "Este requisito no es aplicable al asunto bajo estudio ya que las anomalías que se analizarán son de carácter fáctico, sustantivo y de violación directa de la Constitución."
+UBICACIÓN: II. Consideraciones, numeral 5, párrafo 121
+NOTA: La Corte considera que el requisito se refiere a irregularidades procesales y que aquí no se alega ninguna.
+ALERTA: En este párrafo la Corte anuncia que analizará anomalías fácticas, sustantivas y de violación directa. En el caso concreto no analizó las dos primeras (ver CE3 y CE4).
+
+---
+
+CRITERIO: RG5
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "En la tutela, la accionante señaló con claridad los presupuestos fácticos del caso y expuso con suficiencia las razones en las cuales sustenta la afirmación de que le fueron vulnerados sus derechos fundamentales."
+UBICACIÓN: II. Consideraciones, numeral 5, párrafo 122
+NOTA: El pasaje no analiza la exigencia de haber invocado los argumentos en el proceso judicial.
+ALERTA: En los párrafos 103 y 168 la Corte reconoce que la accionante alegó explícitamente los defectos fáctico y sustantivo. La violación directa de la Constitución la considera alegada solo "de forma implícita". La Corte aplica las facultades extra y ultra petita y el principio iura novit curia (numeral 2.c, párrafos 97 a 104).
+
+---
+
+CRITERIO: RG6
+DETERMINACIÓN: no aplica
+NIVEL: I
+PASAJE: "Este requisito no aplica para el caso el concreto."
+UBICACIÓN: II. Consideraciones, numeral 5, párrafo 123
+NOTA: La Corte no desarrolla el motivo. Las providencias atacadas son autos de la Sala de Casación Civil en un proceso de simulación, no sentencias de tutela.
+
+---
+
+CRITERIO: CE1
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: II. Consideraciones, numeral 6, párrafo 124
+NOTA: La providencia solo enuncia el defecto orgánico en el listado de la Sentencia C-590 de 2005. Ni la parte actora ni la Corte lo analizan respecto de las providencias atacadas.
+
+---
+
+CRITERIO: CE2
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: II. Consideraciones, numeral 6, párrafo 124
+NOTA: El defecto procedimental absoluto aparece solo en el listado genérico de causales. No se pronuncia sobre él.
+
+---
+
+CRITERIO: CE3
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "En estos términos, al hallarse la configuración del defecto por violación directa de la Constitución, la Sala encuentra que no es necesario abordar el estudio de los defectos sustantivo y fáctico alegados por la accionante."
+UBICACIÓN: II. Consideraciones, numeral 9, párrafo 185
+NOTA: El defecto fáctico fue alegado por la accionante (párrafos 55 y 171) y formulado como problema jurídico (párrafo 105, iii). La Corte omitió su estudio una vez halló configurado el CE8. La Corte lo caracteriza en el párrafo 128 y siguientes, sin determinar si se configura.
+ALERTA: Omisión del examen de una causal alegada por la parte.
+
+---
+
+CRITERIO: CE4
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "En estos términos, al hallarse la configuración del defecto por violación directa de la Constitución, la Sala encuentra que no es necesario abordar el estudio de los defectos sustantivo y fáctico alegados por la accionante."
+UBICACIÓN: II. Consideraciones, numeral 9, párrafo 185
+NOTA: El defecto sustantivo fue alegado por la accionante (párrafos 55 y 171) y formulado como problema jurídico (párrafo 105, ii). La Corte lo caracteriza en los párrafos 133 y 134, sin determinar si se configura.
+ALERTA: Omisión del examen de una causal alegada por la parte.
+
+---
+
+CRITERIO: CE5
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: II. Consideraciones, numeral 6, párrafo 124
+NOTA: El error inducido aparece solo en el listado genérico de causales.
+
+---
+
+CRITERIO: CE6
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: II. Consideraciones, numeral 6, párrafo 124; numeral 8, párrafos 148, 163 y 164
+NOTA: La Corte no se pronuncia sobre si los autos atacados carecen de motivación. Alude al deber de motivar las decisiones de selección negativa al reseñar la Sentencia C-713 de 2008, y el magistrado disidente lo invoca, sin que la Corte lo adopte como defecto.
+
+---
+
+CRITERIO: CE7
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: II. Consideraciones, numeral 6, párrafo 124
+NOTA: El desconocimiento del precedente aparece solo en el listado genérico de causales. La Corte cita precedentes (T-012 de 2016, T-093 de 2019, SU-080 de 2020) para fundar el enfoque de género, pero no declara un defecto por desconocimiento del precedente.
+
+---
+
+CRITERIO: CE8
+DETERMINACIÓN: configurado
+NIVEL: T
+PASAJE: "En los términos planteados, la Corte considera que se configuró un defecto por violación directa de la Constitución. Ciertamente, la Corte Suprema de Justicia desconoció la obligación de velar por los mandatos constitucionales de igualdad y no discriminación en contra de la mujer al no hacer uso de la facultad de selección positiva cuando estudió la demanda de casación interpuesta por la señora Diana Yazmín Montes Escobar, dado el contexto descrito."
+PASAJE: "En suma, la falta de selección oficiosa positiva del recurso de casación interpuesto por la señora Diana Yazmín Montes Escobar generó una violación directa de la Constitución por inaplicación de los artículos 13 y 43 de la Carta."
+UBICACIÓN: II. Consideraciones, numeral 9, párrafos 176 y 182
+NOTA: La Corte formula el defecto con el Auto del 6 de agosto de 2019 (ver párrafo 183). El Auto del 16 de septiembre de 2019 se deja sin efectos "por ende". No hay un análisis independiente de ese segundo auto.
+ALERTA: Recalificación. La accionante alegó expresamente los defectos fáctico y sustantivo y, en lo relativo al género, invocó la casación oficiosa del artículo 336 del CGP. La Corte identifica el defecto de violación directa a partir de argumentos "implícitos" (párrafos 96, 103 y 177). Además, ubica la omisión en la facultad de selección positiva oficiosa del artículo 16 de la Ley 270 de 1996 y no en la casación oficiosa del artículo 336. Hay salvamento de voto del magistrado Antonio José Lizarazo Ocampo, que sostiene que no se podía inferir razonablemente ese defecto de la demanda. Hay aclaración de voto del magistrado Alejandro Linares Cantillo, cuyo contenido no se transcribe en la providencia entregada.
+
+---
+
+CRITERIO: DECISIÓN
+PASAJE: "REVOCAR los fallos emitidos por la Corte Suprema de Justicia, en primera instancia, por la Sala de Casación Laboral el 4 de marzo de 2020 y, en segunda instancia, por la Sala de Casación Penal el 9 de junio de 2020, dentro de la acción de tutela presentada por la señora Diana Yazmín Montes Escobar contra la Sala de Casación Civil de la referida Corporación. En su lugar, AMPARAR los derechos fundamentales a la igualdad y no discriminación de la accionante."
+PASAJE: "DEJAR SIN EFECTOS el Auto del 6 de agosto de 2019, proferido por la Sala de Casación Civil de la Corte Suprema de Justicia, dentro del marco del proceso de simulación iniciado por la señora Diana Yazmín Montes Escobar, por incurrir en un defecto por violación directa de la Constitución y, por ende, también DEJAR SIN EFECTOS el Auto del 16 de septiembre de 2019, proferido por la misma Corporación, de acuerdo con lo establecido en la parte motiva de esta providencia."
+PASAJE: "ORDENAR a la Sala de Casación Civil de la Corte Suprema de Justicia que, en el término de un mes contado a partir de la notificación de esta decisión, profiera un nuevo auto con el cual admita el recurso de casación interpuesto por la señora Diana Yazmín Montes Escobar, siguiendo para tal efecto los argumentos expuestos en esta decisión."
+UBICACIÓN: III. Decisión, numerales Primero, Segundo y Tercero
+NOTA: El numeral Cuarto ordena la comunicación prevista en el artículo 36 del Decreto 2591 de 1991.
+ALERTA: (1) El numeral Primero fecha la primera instancia el 4 de marzo de 2020. En los párrafos 1, 60 y 61 de la misma providencia, el 4 de marzo es el auto admisorio y el fallo de primera instancia es del 17 de marzo de 2020. (2) La accionante invocó los derechos al debido proceso, al acceso a la administración de justicia y a la igualdad ante la ley (párrafo 3). La Corte ampara "la igualdad y no discriminación". (3) Hay salvamento de voto del magistrado Lizarazo Ocampo y aclaración de voto del magistrado Linares Cantillo.
+
+---
+
+RESERVADO A LA PERSONA
+- ¿La Corte inició la violación directa de la Constitución a partir de argumentos suficientemente inferibles de la demanda, o excedió los límites de la facultad extra y ultra petita? Ver párrafos 96 a 104 y el salvamento de voto.
+- ¿Es adecuada la distinción que la Corte hace entre la selección positiva de oficio (artículo 16 de la Ley 270 de 1996) y la casación oficiosa (artículo 336 del CGP) para fundar el defecto sobre los autos atacados?
+- ¿La omisión de la Corte de analizar los defectos fáctico y sustantivo alegados por la accionante afecta el alcance de la decisión?
+- ¿El Auto del 16 de septiembre de 2019 debía recibir un análisis propio, o basta que se deje sin efectos "por ende"?
+- ¿Qué efecto tiene la discrepancia en la fecha de la sentencia de primera instancia del numeral Primero (4 de marzo de 2020) frente al texto de los antecedentes (17 de marzo de 2020)?
+- ¿El tratamiento de RG4 y RG6 como "no aplica", con motivación mínima, es suficiente?
+- ¿Cuál es el alcance de la aclaración de voto del magistrado Linares Cantillo, cuyo texto no aparece en la providencia entregada?

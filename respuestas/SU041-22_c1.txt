@@ -1,0 +1,168 @@
+CRITERIO: LC
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "En esta oportunidad, el accionante actúa en forma directa y en defensa de su derecho al debido proceso y acceso a la administración de justicia, de los cuales es titular. Por lo tanto, se encuentra legitimado para intervenir en esta causa."
+PASAJE: "En efecto, la presente acción se dirige contra la Sala de Casación Laboral de la CSJ, autoridad pública que profirió las decisiones judiciales que el accionante acusa de haber vulnerado sus derechos. Por lo tanto, es claro que existe legitimación por pasiva respecto de dicha corporación."
+PASAJE: "todo lo cual permite predicar de ella legitimación por pasiva en el presente proceso."
+UBICACIÓN: II.B, numerales 33 a 36
+NOTA: La ficha cubre la legitimación por activa (numeral 33) y por pasiva (numerales 34 y 35). El último pasaje se refiere a Colpensiones, vinculada como tercero con interés. La Corte resuelve igual para las dos providencias atacadas.
+ALERTA: Frente al Patrimonio Autónomo de Remanentes del ISS, la Corte no declara "no cumple" en términos de legitimación. Dispone su desvinculación así: "se dispondrá su desvinculación por cuanto no tuvo participación en los hechos que el actor pone de presente como lesivos de sus garantías fundamentales." (numeral 36).
+
+---
+
+CRITERIO: RG1
+DETERMINACIÓN: cumple
+NIVEL: I
+PASAJE: "Más allá de ser un asunto de naturaleza meramente legal discutido en sede de la jurisdicción ordinaria laboral, la declaratoria como desierto del recurso de casación presentado por el accionante contra la sentencia de segunda instancia que negó su pretensión de reconocimiento de pensión de vejez, tiene significativa injerencia en la eficacia de garantías y principios de carácter constitucional como el derecho fundamental al debido proceso (art. 29 de la Constitución), el derecho de acceso a la administración de justicia o a la tutela judicial efectiva (art. 229 Ibidem) y el principio de prevalencia de lo sustancial sobre lo formal (art. 228, Ibidem)."
+PASAJE: "Así las cosas, como quiera que la presente acción de tutela satisface los requisitos generales de procedencia, le corresponde a la Sala entrar a examinar el fondo de los planteamientos puestos de presente por el accionante"
+UBICACIÓN: II.B, numerales 37, 38 y 47
+NOTA: El numeral 38 desarrolla el análisis sin usar la fórmula "cumple". La conclusión de cumplimiento surge de relacionarlo con el numeral 47.
+ALERTA: El numeral 31 enuncia que, frente a providencias de altas cortes, la sustentación de los requisitos generales "requiere de una argumentación cualificada". En el análisis de cada requisito la Corte no declara expresamente cómo aplicó ese estándar.
+
+---
+
+CRITERIO: RG2
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "Contra el primer proveído cabía únicamente el recurso de reposición[24], que fue efectivamente ejercido por el demandante; contra el segundo, que resolvió la reposición, no procedía recurso alguno[25]. Por consiguiente, la demanda de tutela satisface el requisito de subsidiariedad ya que el actor no cuenta con otro mecanismo dentro del proceso ordinario para reclamar la protección de las garantías fundamentales que, según manifiesta, le fueron quebrantadas por la declaratoria de desierto del recurso extraordinario de casación."
+UBICACIÓN: II.B, numerales 39 y 40
+NOTA: La Corte examina cada auto por separado en el razonamiento (reposición ejercida frente al primero; ningún recurso frente al segundo), pero llega a la misma determinación para ambos.
+
+---
+
+CRITERIO: RG3
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "Esta decisión fue notificada el 01 de julio de 2020[28] y el 3 de agosto del mismo año[29], se presentó la demanda de tutela por parte del accionante. Por lo tanto, esta exigencia se encuentra satisfecha."
+UBICACIÓN: II.B, numerales 41 y 42
+NOTA: La Corte toma como punto de partida la notificación del auto del 22 de enero de 2020, que resolvió la reposición.
+
+---
+
+CRITERIO: RG4
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "La Sala nota que la irregularidad alegada por el accionante sí tiene un efecto determinante en sus garantías fundamentales, pues implicó para él quedar desprovisto del último recurso judicial con que contaba dentro del proceso para reclamar el reconocimiento de la pensión de vejez."
+UBICACIÓN: II.B, numerales 43 a 45
+NOTA: En los numerales 43 y 44 la Corte reseña lo que alega el accionante. La determinación de la Corte está en el numeral 45.
+
+---
+
+CRITERIO: RG5
+DETERMINACIÓN: cumple
+NIVEL: I
+PASAJE: "Así las cosas, como quiera que la presente acción de tutela satisface los requisitos generales de procedencia, le corresponde a la Sala entrar a examinar el fondo de los planteamientos puestos de presente por el accionante"
+PASAJE: "Tras constatar la satisfacción de los requisitos genéricos de procedencia excepcional de la acción de tutela contra providencias judiciales"
+UBICACIÓN: II.B, numeral 47; II.I, numeral 97
+NOTA: La providencia enuncia este requisito en el numeral 30, pero no le dedica un análisis autónomo. La determinación se infiere de la afirmación global de cumplimiento de los requisitos generales.
+ALERTA: El numeral 49 remite al análisis de procedencia general en los "numerales 32 a 44", aunque el análisis se extiende hasta el numeral 47.
+
+---
+
+CRITERIO: RG6
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "Esta solicitud de tutela se dirige contra dos autos proferidos por la Sala de Casación Laboral de la CSJ proferidos dentro de un proceso ordinario laboral. Por lo tanto, se cumple con la regla de improcedencia de tutela contra providencias de tutela."
+UBICACIÓN: II.B, numeral 46
+
+---
+
+CRITERIO: CE1
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no aplica
+NOTA: El numeral 51 solo enuncia el defecto orgánico dentro de la lista general de causales. La Corte no se pronuncia sobre su configuración en el caso.
+
+---
+
+CRITERIO: CE2
+DETERMINACIÓN: configurado
+NIVEL: T
+PASAJE: "La providencia cuestionada desatendió el principio procesal y constitucional de prevalencia de lo sustancial, y, por lo tanto, configura un defecto procedimental por exceso ritual manifiesto violatorio de los derechos fundamentales del accionante al debido proceso y al acceso a la administración de justicia, por cuanto quedó desprovisto de la posibilidad de agotar el trámite de casación dentro del proceso que promovió con el fin de acceder a la pensión de vejez."
+PASAJE: "Al haber declarado desierto el recurso de casación por falta de legitimación adjetiva en el caso concreto, la CSJ privilegió una norma procesal de rango legal por encima de un principio constitucional, convirtió las formas en obstáculo y no en instrumento para la satisfacción de derechos sustantivos, y con ello incurrió en un defecto procedimental por exceso ritual manifiesto que lesionó las garantías fundamentales del aquí accionante."
+UBICACIÓN: II.H, numerales 83 y 92
+NOTA: La Corte funda la determinación en una "aplicación puramente formal e irreflexiva" del artículo 75 del CGP (numeral 83). Esto se desarrolla en seis razones adicionales, numerales 84 a 90. El análisis se centra en el auto que declaró desierto el recurso. No hay una determinación separada sobre el auto que no repuso. Ambos se dejan sin efectos.
+ALERTA: Variante. El numeral 51 describe el "defecto procedimental absoluto" como actuar "completamente al margen del procedimiento establecido". La Corte resuelve el caso por el defecto procedimental por exceso ritual manifiesto, que desarrolla en el numeral 53. No hay recalificación de lo alegado por el accionante, que invocó el mismo defecto (numeral 3).
+
+---
+
+CRITERIO: CE3
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no aplica
+NOTA: La lista de causales del numeral 51 no incluye el defecto fáctico. La Corte no se pronuncia sobre él.
+
+---
+
+CRITERIO: CE4
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no aplica
+NOTA: El numeral 51 enuncia el defecto material o sustantivo solo en la lista general. La Corte no lo analiza en el caso. Examina el contenido del artículo 75 del CGP (numerales 60 a 65) en el marco del defecto procedimental.
+
+---
+
+CRITERIO: CE5
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no aplica
+NOTA: El error inducido aparece solo en la lista general del numeral 51.
+
+---
+
+CRITERIO: CE6
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no aplica
+NOTA: La decisión sin motivación aparece solo en la lista general del numeral 51. La autoridad accionada sostuvo que sus providencias "fueron debidamente motivadas" (numeral 17). La Corte no se pronuncia sobre ello.
+
+---
+
+CRITERIO: CE7
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no aplica
+NOTA: El desconocimiento del precedente aparece solo en la lista general del numeral 51. La Corte transcribe que el auto del 22 de enero de 2020 invocó la decisión CSJ AL 5231-2019 (numeral 82), pero no analiza si hubo desconocimiento de precedente.
+
+---
+
+CRITERIO: CE8
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no aplica
+NOTA: La violación directa de la Constitución aparece solo en la lista general del numeral 51.
+ALERTA: La Corte invoca los artículos 29, 228 y 229 de la Constitución como parámetro del análisis, pero lo hace dentro del defecto procedimental por exceso ritual manifiesto. No lo rotula como violación directa de la Constitución.
+
+---
+
+CRITERIO: DECISIÓN
+DETERMINACIÓN: tutela concedida
+NIVEL: T
+PASAJE: "REVOCAR la sentencia de tutela proferida por la Sala de Casación Civil de la Corte Suprema de Justicia el 15 de abril de 2021, a través de la cual confirmó el fallo de tutela proferido por la Sala de Casación Penal de la Corte Suprema de Justicia el 22 de septiembre de 2020. En su lugar, TUTELAR los derechos fundamentales al debido proceso y de acceso a la administración de justicia del ciudadano José Darío Pérez Valencia."
+PASAJE: "DEJAR SIN EFECTOS los autos proferidos por la Sala de Casación Laboral de la Corte Suprema de Justicia AL-2819 – 2019, proferido el 17 de julio de 2019, y AL 079-2020 proferido el 22 de enero de 2020, dentro del proceso con radicación 83203."
+PASAJE: "ORDENAR a la Sala de Casación Laboral de la Corte Suprema de Justicia que, dentro de los cinco (5) días siguientes a la notificación de esta sentencia, reanude el trámite de casación dentro del proceso con radicación 83203, a partir de la presentación de la demanda de casación el 5 de marzo de 2019 por el abogado Luis Julio Dassa Pérez como apoderado sustituto del demandante José Darío Pérez Valencia."
+PASAJE: "DESVINCULAR de esta acción al Patrimonio Autónomo de Remanentes del ISS, por las razones expuestas en la parte motiva de esta sentencia."
+UBICACIÓN: III. Decisión, numerales primero a cuarto
+NOTA: El accionante invocó los derechos al debido proceso, a la igualdad ante la ley, a la seguridad social, al mínimo vital y a la protección de la tercera edad (numeral 1). La parte resolutiva ampara solo el debido proceso y el acceso a la administración de justicia. El acceso a la administración de justicia no figuraba en el listado inicial del accionante, aunque el numeral 33 indica que actuó en defensa de ese derecho.
+ALERTA: Los autos se identifican en la parte resolutiva como AL-2819 – 2019 y AL 079-2020. El numeral 17 los cita como "CSJ AL2819-2019 y CSJ AL079-2020".
+
+---
+
+RESERVADO A LA PERSONA
+
+- ¿Es suficiente, como análisis del RG5, la afirmación global de cumplimiento de los requisitos generales, sin examen autónomo de la identificación de hechos y derechos ni de su alegación previa en el proceso?
+- ¿Aplicó la Corte el estándar de "argumentación cualificada" que enuncia en el numeral 31 para tutelas contra providencias de altas cortes? ¿Cumplió ese estándar?
+- ¿Es razonable, a la luz del RG3, el plazo transcurrido entre la notificación del 1 de julio de 2020 y la presentación de la tutela el 3 de agosto de 2020? ¿Es razonable que la Corte tome como referencia la notificación del auto que resolvió la reposición?
+- ¿Debe considerarse equivalente la configuración del "defecto procedimental por exceso ritual manifiesto" a la causal CE2, dado que el numeral 51 describe un "defecto procedimental absoluto"?
+- ¿Es correcta la interpretación que hace la Corte de los artículos 75 del CGP y 114 del CGP, y de la noción de acto procesal, al calificar la autorización de copias como carente de trascendencia jurídica?
+- ¿Cómo debe valorarse la omisión de la Corte de pronunciarse sobre los derechos a la igualdad, la seguridad social, el mínimo vital y la protección de la tercera edad alegados por el accionante?
+- ¿Cómo debe valorarse la desvinculación del Patrimonio Autónomo de Remanentes del ISS, dado que la Corte no la formula en términos de legitimación por pasiva?
+- ¿Cuál es la relevancia de las diferencias entre las edades del accionante que registra la providencia (71 años en el numeral 3; 73 años en el numeral 90)?
+- ¿Existe solapamiento entre el defecto procedimental declarado y la violación directa de la Constitución (CE8), dado que la Corte afirma que se "privilegió una norma procesal de rango legal por encima de un principio constitucional"?

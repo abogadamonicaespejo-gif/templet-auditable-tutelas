@@ -1,0 +1,251 @@
+Nota previa: el texto entregado abre con un encabezado de relatoría rotulado «Sentencia T-375 de 2014», pero el cuerpo es la Sentencia T-217 de 2023. Solo se usa el cuerpo. La tutela se dirige contra cuatro providencias: el Auto del 7 de diciembre de 2018, la Sentencia del 23 de abril de 2019, los Autos del 8 y 16 de febrero de 2021 (que la Corte trata conjuntamente) y la Sentencia del 23 de febrero de 2021. Cuando la determinación es distinta para alguna, se separan las fichas. Cuando varias providencias reciben la misma determinación, se agrupan en una sola ficha.
+
+---
+CRITERIO: LC
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "En el caso concreto se supera el requisito de la legitimación en la causa por activa por cuanto la demanda fue presentada por el apoderado judicial de la señora Oliva López de Vargas (a quien presuntamente se le vulneraron los derechos fundamentales cuya protección se solicita en el presente trámite), tal como consta en el poder especial allegado al expediente."
+PASAJE: "Así mismo, se entiende acreditada la legitimación por pasiva respecto del Juzgado Segundo Civil del Circuito de Bucaramanga y de la Sala Civil-Familia del Tribunal Superior del Distrito Judicial de Bucaramanga, en tanto que fueron las autoridades judiciales que profirieron las providencias que generaron la supuesta afectación de los derechos fundamentales."
+UBICACIÓN: II.B, numeral 56
+NOTA: La determinación es común a todas las providencias atacadas. Cubre la legitimación por activa y por pasiva.
+
+---
+CRITERIO: RG1
+PROVIDENCIA ATACADA: Sentencia del 23 de febrero de 2021 (Sala Civil-Familia del Tribunal Superior del Distrito Judicial de Bucaramanga)
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "Para la Corte Constitucional, se cumple con este supuesto de relevancia respecto de los argumentos planteados en los defectos orgánico, procedimental y de violación directa a la Constitución."
+PASAJE: "De ahí que, la acción plantea una cuestión directamente relacionada con el goce efectivo del derecho al debido proceso en unas circunstancias concretas."
+UBICACIÓN: II.B, numeral 74
+NOTA: La Corte formula la determinación respecto de los argumentos de los tres defectos y no nombra expresamente la providencia.
+ALERTA: El numeral 77 limita la procedencia al examen de los defectos orgánico, procedimental absoluto y violación directa de la Constitución.
+
+---
+CRITERIO: RG1
+PROVIDENCIA ATACADA: Auto del 7 de diciembre de 2018; Sentencia del 23 de abril de 2019; Autos del 8 y 16 de febrero de 2021
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: II.B, numerales 58 a 66 y 74
+NOTA: La Corte resolvió la improcedencia de estas providencias por inmediatez o subsidiariedad. El numeral 74 solo se pronuncia sobre la relevancia de los argumentos relativos al fallo de segunda instancia.
+
+---
+CRITERIO: RG2
+PROVIDENCIA ATACADA: Auto del 7 de diciembre de 2018
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: II.B, numeral 58
+NOTA: La Corte resolvió esta providencia por inmediatez y no se pronuncia sobre subsidiariedad frente a ella.
+
+---
+CRITERIO: RG2
+PROVIDENCIA ATACADA: Sentencia del 23 de abril de 2019 (Juzgado Segundo Civil del Circuito de Bucaramanga)
+DETERMINACIÓN: no cumple
+NIVEL: T
+PASAJE: "En concreto, frente al Auto del 7 de diciembre de 2018 y la Sentencia del 23 de abril de 2019 proferidas por el Juzgado Segundo Civil del Circuito de Bucaramanga, la Corte encontró que la acción de tutela carecía de inmediatez en la primera y subsidiariedad en la segunda."
+UBICACIÓN: I. Síntesis de la decisión, numeral 116
+NOTA: Solo la síntesis atribuye subsidiariedad a esta providencia. El análisis de los numerales 59 y 60 y la parte resolutiva la resuelven por inmediatez.
+ALERTA: Contradicción interna de la providencia sobre el requisito incumplido frente a esta sentencia (ver RG3 y DECISIÓN).
+
+---
+CRITERIO: RG2
+PROVIDENCIA ATACADA: Autos del 8 y 16 de febrero de 2021
+DETERMINACIÓN: no cumple
+NIVEL: T
+PASAJE: "por cuanto (i) los interesados cuentan con la posibilidad de ejercer otros recursos como es el de reposición de conformidad con el artículo 318 del Código General del Proceso"
+PASAJE: "Por consiguiente, la Sala de Revisión considera que la acción de tutela no es procedente en contra de los autos del 8 y 16 de febrero de 2021."
+UBICACIÓN: II.B, numeral 65
+NOTA: La Corte califica estas providencias como autos de trámite y señala que el recurso de reposición «no ejercieron». La parte resolutiva confirma la improcedencia por subsidiariedad.
+ALERTA: La síntesis (numeral 116) los fecha «8 y 16 de febrero de 2016». El análisis y la parte resolutiva dicen 2021.
+
+---
+CRITERIO: RG2
+PROVIDENCIA ATACADA: Sentencia del 23 de febrero de 2021
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "A su turno y en lo que se refiere a la Sentencia del 23 de febrero de 2021 proferida por la Sala Civil-Familia del Tribunal Superior de Distrito Judicial de Bucaramanga, la Corte encuentra que se acredita el requisito, por cuanto se trata de una providencia proferida en segunda instancia, siendo que el accionante intentó el recurso extraordinario de casación, el cual, con providencia del 5 de abril del 2021 fue declarado improcedente por la Sala de Casación Civil-Familia de la Corte Suprema de Justicia."
+UBICACIÓN: II.B, numeral 66
+
+---
+CRITERIO: RG3
+PROVIDENCIA ATACADA: Auto del 7 de diciembre de 2018
+DETERMINACIÓN: no cumple
+NIVEL: T
+PASAJE: "Así las cosas, las pretensiones en contra del auto del 7 de diciembre de 2018 que negó la prejudicialidad no cumplen con el requisito de la inmediatez, toda vez que transcurrió un periodo de tiempo bastante largo (casi 3 años) en los que la accionante decidió continuar con el proceso judicial."
+UBICACIÓN: II.B, numeral 58
+
+---
+CRITERIO: RG3
+PROVIDENCIA ATACADA: Sentencia del 23 de abril de 2019
+DETERMINACIÓN: no cumple
+NIVEL: T
+PASAJE: "Igualmente, se considera que la acción de tutela no sería procedente respecto de las pretensiones en contra de la providencia de primera instancia del trámite en cuestión, proferida el 23 de abril de 2019 por el Juzgado Segundo Civil del Circuito de Bucaramanga."
+PASAJE: "Por esta razón, respecto de estas pretensiones, la Sala Segunda de Revisión de Tutelas confirmará las decisiones de instancia del proceso de tutela en las que se encontró que no se acreditaba el requisito de inmediatez, por lo que, se declarará improcedente la acción de tutela."
+PASAJE: "DECLARAR improcedente la acción de tutela presentada a través de apoderado judicial por Oliva López de Vargas en contra de la Sentencia del 23 de abril de 2019 y de los Autos del 8 y 16 de febrero de 2021 por no cumplir con los requisitos de inmediatez y subsidiariedad, respectivamente."
+UBICACIÓN: II.B, numerales 59 y 60; III. Decisión, numeral SEGUNDO, 1)
+NOTA: El numeral 59 no nombra el requisito incumplido. La asignación a la inmediatez resulta de la parte resolutiva («respectivamente») y del numeral 60.
+ALERTA: La síntesis (numeral 116) atribuye a esta sentencia la falta de subsidiariedad y no de inmediatez. El numeral 60 habla de la «Sala Segunda de Revisión de Tutelas», mientras que la sentencia fue dictada por la Sala Cuarta.
+
+---
+CRITERIO: RG3
+PROVIDENCIA ATACADA: Autos del 8 y 16 de febrero de 2021; Sentencia del 23 de febrero de 2021
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "En cuanto a los autos proferidos en febrero de 2021 en los que se devolvió el expediente para sustanciación al magistrado a quien originalmente se le había otorgado el reparto, a pesar de que se había derrotado su ponencia, y a la Sentencia del 23 de febrero de 2021 proferida por la Sala Civil-Familia del Tribunal Superior, se advierte que se acredita el requisito de inmediatez, por cuanto no transcurrió mucho tiempo después de proferidas estas decisiones respecto del momento en que se interpuso la acción de tutela (aproximadamente 6 meses)."
+UBICACIÓN: II.B, numeral 61
+
+---
+CRITERIO: RG4
+PROVIDENCIA ATACADA: Sentencia del 23 de febrero de 2021
+DETERMINACIÓN: cumple
+NIVEL: T
+PASAJE: "La Sala estima que esta exigencia se cumple, por cuanto los defectos alegados por la accionante se basan en la ocurrencia de un evento que, es determinante en la toma de la decisión judicial, como lo es que el siguiente Magistrado en turno rechace el conocimiento del caso y devolviera el expediente al Magistrado cuya ponencia había sido derrotada en la Sala Civil-Familia del Tribunal Superior de Distrito Judicial de Bucaramanga."
+PASAJE: "Es claro entonces para la Corte que la decisión adoptada por la Corporación judicial accionada necesariamente tendría que haber sido distinta a esa ponencia que fue derrotada."
+UBICACIÓN: II.B, numeral 75
+
+---
+CRITERIO: RG4
+PROVIDENCIA ATACADA: Auto del 7 de diciembre de 2018; Sentencia del 23 de abril de 2019; Autos del 8 y 16 de febrero de 2021
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: II.B, numeral 75
+NOTA: El numeral 75 examina el carácter decisivo solo respecto de los defectos alegados contra el fallo de segunda instancia.
+
+---
+CRITERIO: RG5
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: II.B, numerales 53 a 77
+NOTA: El numeral 53 enuncia el requisito como «(f)», pero el análisis del caso concreto no se pronuncia sobre él. La determinación es común a todas las providencias.
+
+---
+CRITERIO: RG6
+DETERMINACIÓN: cumple
+NIVEL: I
+PASAJE: "Dado que en este caso la acción de tutela no se ha interpuesto en contra de decisiones judiciales que resuelvan acciones de tutela, no profundizará en el análisis de esta causal genérica de procedibilidad."
+UBICACIÓN: II.B, numeral 76
+NOTA: La Corte no usa la expresión «cumple»; la determinación resulta de constatar que ninguna de las providencias atacadas resuelve una tutela. Es común a todas las providencias.
+
+---
+CRITERIO: CE1
+PROVIDENCIA ATACADA: Sentencia del 23 de febrero de 2021
+DETERMINACIÓN: configurado
+NIVEL: T
+PASAJE: "A su vez, se configuró un defecto orgánico porque el magistrado José Mauricio Marín Mora había perdido la competencia para sustanciar y ser ponente de la sentencia después de que el 20 de octubre de 2020 se derrotó su proyecto de fallo."
+PASAJE: "De manera que, al proferir la Sentencia del 23 de febrero de 2021, carecía de competencia para tal efecto y vulneró la garantía del debido proceso."
+UBICACIÓN: II.H, numeral 112
+NOTA: La accionante alegó «defecto orgánico absoluto» (numerales 29 y 30) y adujo también la pérdida de competencia por el transcurso de más de un año (numeral 31). La Corte decide por la derrota de la ponencia, el reglamento de las salas de decisión y la cosa juzgada.
+ALERTA: La providencia escribe el apellido del magistrado como «Marín Roa» en unos numerales y «Marín Mora» en otros. Aquí se transcribe sin corregir.
+
+---
+CRITERIO: CE1
+PROVIDENCIA ATACADA: Auto del 7 de diciembre de 2018; Sentencia del 23 de abril de 2019; Autos del 8 y 16 de febrero de 2021
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: II.B, numeral 77
+NOTA: La Corte limita el examen de causales específicas a la sentencia del 23 de febrero de 2021.
+
+---
+CRITERIO: CE2
+PROVIDENCIA ATACADA: Sentencia del 23 de febrero de 2021
+DETERMINACIÓN: configurado
+NIVEL: T
+PASAJE: "Esto se traduce, por una parte, en un defecto procedimental absoluto en el sentido en que se desconocieron por completo las normas que guían el proceso de aprobación de ponencias en los tribunales superiores de distrito judicial."
+PASAJE: "La reconformación de la Sala no permite devolver la competencia al Magistrado a quien se le derrotó la ponencia, sino que, sin importar que la Magistrada que adoptó la decisión ya se haya retirado, esa determinación adoptada por la Sala está cobijada por la garantía de la cosa juzgada."
+UBICACIÓN: II.H, numeral 111
+NOTA: La accionante alegó «defecto procedimental» (numeral 32). La Corte lo resuelve en la modalidad de defecto procedimental absoluto.
+ALERTA: Variante de modalidad (procedimental absoluto). El numeral 111 cita el «Acuerdo 018 de 1997», mientras que el numeral 90 y la nota 123 hablan del Acuerdo 108 de 1997. La síntesis (numeral 118) escribe «defecto procedimental absolutivo».
+
+---
+CRITERIO: CE2
+PROVIDENCIA ATACADA: Auto del 7 de diciembre de 2018; Sentencia del 23 de abril de 2019; Autos del 8 y 16 de febrero de 2021
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: II.B, numerales 58 a 65
+NOTA: Estas providencias fueron declaradas improcedentes sin examinar causales específicas.
+
+---
+CRITERIO: CE3
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: I, numeral 28; II.B, numeral 77
+NOTA: La accionante alegó defecto fáctico contra la sentencia de primera instancia (numeral 28). La Corte declaró improcedentes esas pretensiones y no se pronuncia sobre el defecto. La determinación es común a todas las providencias.
+
+---
+CRITERIO: CE4
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: I, numeral 28; II.B, numeral 77
+NOTA: La accionante alegó defecto sustantivo, defecto «material» y «interpretación no razonable» contra la sentencia de primera instancia (numeral 28). La Corte no se pronuncia sobre ellos. La determinación es común a todas las providencias.
+
+---
+CRITERIO: CE5
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: sin numeral aplicable
+NOTA: La providencia no registra alegación ni pronunciamiento sobre error inducido.
+
+---
+CRITERIO: CE6
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: sin numeral aplicable
+NOTA: La providencia no registra alegación ni pronunciamiento sobre decisión sin motivación.
+
+---
+CRITERIO: CE7
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: II.G, numerales 93 a 105; II.H, numeral 110
+NOTA: La Corte invoca las Sentencias T-1087 de 2003 y T-375 de 2014 como fundamento de los defectos procedimental, orgánico y de violación directa de la Constitución, pero no declara configurado ni descartado el desconocimiento del precedente como causal.
+ALERTA: Riesgo de confusión entre el uso de precedente como fundamento y la causal CE7. El numeral 110 cita la «Sentencia T-374 de 2014» y el numeral 113 la «T-375 de 2014». Las notas 126 a 131 atribuyen a T-1087 de 2003 pasajes citados como de «T-1073 de 2003».
+
+---
+CRITERIO: CE8
+PROVIDENCIA ATACADA: Sentencia del 23 de febrero de 2021
+DETERMINACIÓN: configurado
+NIVEL: T
+PASAJE: "Ahora, tal como lo expresó de manera enfática esta Corporación en la Sentencia T-375 de 2014, el incumplimiento de estas reglas relacionadas con el trámite de aprobación de las sentencias tiene un impacto directo en la afectación del derecho fundamental al debido proceso. Por esta razón, la Sala de Revisión también considera que se presentó un defecto por violación directa de la Constitución."
+UBICACIÓN: II.H, numeral 113
+NOTA: La accionante alegó este defecto en el numeral 33.
+ALERTA: El fundamento coincide con el de los defectos orgánico y procedimental (incumplimiento de las reglas de aprobación de ponencias).
+
+---
+CRITERIO: CE8
+PROVIDENCIA ATACADA: Auto del 7 de diciembre de 2018; Sentencia del 23 de abril de 2019; Autos del 8 y 16 de febrero de 2021
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: II.B, numeral 77
+NOTA: La Corte no examina causales específicas respecto de estas providencias.
+
+---
+CRITERIO: DECISIÓN
+PASAJE: "PRIMERO. CONFIRMAR PARCIALMENTE las sentencias del 20 de octubre de 2021 proferida en segunda instancia por la Sala de Casación Laboral de la Corte Suprema de Justicia y el 1 de septiembre de 2021 por la Sala de Casación Civil de la misma Corporación en el sentido de declarar improcedente la acción de tutela por las pretensiones dirigidas en contra del Auto del 7 de diciembre de 2018."
+PASAJE: "SEGUNDO. REVOCAR las sentencias del 20 de octubre de 2021 proferida en segunda instancia por la Sala de Casación Laboral de la Corte Suprema de Justicia y el 1 de septiembre de 2021 por la Sala de Casación Civil de la misma Corporación en la decisión del resto de pretensiones y, en su lugar:"
+PASAJE: "1) DECLARAR improcedente la acción de tutela presentada a través de apoderado judicial por Oliva López de Vargas en contra de la Sentencia del 23 de abril de 2019 y de los Autos del 8 y 16 de febrero de 2021 por no cumplir con los requisitos de inmediatez y subsidiariedad, respectivamente."
+PASAJE: "2) CONCEDER el amparo del derecho al debido proceso de la señora Oliva López, quien obró a través de su apoderado judicial, en relación con las pretensiones en contra de la Sentencia del 23 de febrero de 2021."
+PASAJE: "TERCERO. DEJAR SIN EFECTOS la Sentencia del 23 de febrero de 2021 proferida por la Sala Civil-Familia del Tribunal Superior del Distrito Judicial, y, en consecuencia, ORDENAR a la misma autoridad judicial que profiera una nueva decisión con fundamento en la decisión adoptada por la Sala en audiencia del 20 de octubre de 2020, tomando en consideración los fundamentos de esta providencia."
+UBICACIÓN: III. Decisión, numerales PRIMERO a TERCERO
+NOTA: La accionante pidió declarar la nulidad del proceso ejecutivo desde alguno de tres momentos procesales (numeral 35); la parte resolutiva ordena una nueva decisión de segunda instancia. El numeral 114 precisa que el nuevo fallo no puede fundarse en la ratio decidendi de la ponencia derrotada ni ser proferido por el despacho del magistrado cuya ponencia fue derrotada. El texto entregado indica «Con salvamento parcial de voto» junto al nombre del magistrado Alejandro Linares Cantillo, pero no incluye su contenido.
+ALERTA: El numeral 119 de la síntesis habla de «revocar» la sentencia del 23 de febrero de 2021, y la parte resolutiva ordena dejarla sin efectos. El requisito atribuido a la Sentencia del 23 de abril de 2019 difiere entre la parte resolutiva (inmediatez) y la síntesis (subsidiariedad).
+
+---
+RESERVADO A LA PERSONA
+- ¿Cómo debe registrarse el requisito incumplido por la Sentencia del 23 de abril de 2019, dado que la parte resolutiva (inmediatez) y la síntesis del numeral 116 (subsidiariedad) difieren?
+- ¿Deben tratarse los Autos del 8 y 16 de febrero de 2021 como una sola providencia atacada o como dos, aunque la Corte los resuelve conjuntamente?
+- ¿Qué alcance debe darse a la referencia de la Corte a las Sentencias T-1087 de 2003 y T-375 de 2014: fundamento de los defectos configurados o desconocimiento del precedente (CE7)?
+- ¿Cómo debe tratarse el encabezado de relatoría («Sentencia T-375 de 2014») frente al cuerpo de la T-217 de 2023, y las discrepancias de nombres y fechas (Marín Roa/Marín Mora, Acuerdo 018/108 de 1997, T-374/T-375 de 2014, «Sala Segunda» frente a Sala Cuarta, «2016» frente a 2021)?
+- ¿La ausencia de pronunciamiento de la Corte sobre el argumento del artículo 121 del Código General del Proceso, alegado por la accionante, debe consignarse como parte del análisis de CE1?
+- ¿Cómo debe registrarse que los tres defectos configurados (CE1, CE2, CE8) comparten el mismo fundamento fáctico y normativo?
+- ¿Debe consultarse el salvamento parcial de voto del magistrado Linares Cantillo, cuyo contenido no fue entregado?

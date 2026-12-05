@@ -1,0 +1,161 @@
+CRITERIO: LC
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: sin evidencia en la providencia
+UBICACIÓN: no hay pronunciamiento expreso
+NOTA: La providencia identifica a las partes (apoderado de Conexcel S.A.S. en reorganización, contra el Juzgado 47 Civil del Circuito de Bogotá y la Sala Civil del Tribunal Superior de Bogotá), pero no decide si cumple o no la legitimación por activa ni por pasiva.
+
+---
+
+CRITERIO: RG1
+DETERMINACIÓN: no cumple
+NIVEL: T
+PASAJE: "Aunado a lo anterior, la Sala considera que la acción de tutela objeto de revisión no cumple con el requisito de relevancia constitucional."
+PASAJE: "(i) versa sobre un asunto meramente legal, de connotación patrimonial y privada, (ii) no está de por medio la definición, alcance, contenido y goce de un derecho fundamental, y (iii) el proceso de tutela tiene origen en una actuación omisiva o negligente por parte de la sociedad accionante."
+PASAJE: "Por consiguiente, no es constitucionalmente relevante la presente acción de tutela en la medida en que no se observan actuaciones judiciales ostensiblemente arbitrarias que hagan procedente la intervención del juez constitucional."
+UBICACIÓN: Parte III (Caso concreto), literal b, numerales 1.13 a 1.17
+NOTA: La Corte funda su conclusión en tres razones, desarrolladas en 1.14, 1.15 y 1.16.
+ALERTA: Variante. En la parte considerativa (II.5.2 a 5.5) la Corte expone tres criterios de relevancia: asunto no meramente legal o económico, debate sobre el contenido, alcance y goce de un derecho fundamental, y la tutela no como instancia adicional. En el caso concreto el tercer fundamento es la "actuación omisiva o negligente" de la accionante. Además, la Corte rechaza que la alegada violación del debido proceso baste por sí sola para acreditar el requisito.
+
+---
+
+CRITERIO: RG2
+DETERMINACIÓN: no cumple
+NIVEL: T
+PASAJE: "De acuerdo con lo expuesto, para la Sala Séptima de Revisión no cabe duda acerca de que la presente acción de tutela no cumple con el requisito de subsidiariedad."
+PASAJE: "En conclusión, la Sala reitera que el recurso extraordinario de casación constituía el mecanismo de defensa idóneo y eficaz para que Conexcel controvirtiera las supuestas irregularidades de la sentencia de segunda instancia emitida por la Sala Civil del Tribunal Superior de Bogotá."
+PASAJE: "Finalmente, en el presente caso se descarta la existencia de un perjuicio irremediable en razón a que Conexcel no argumentó cuál era la inminencia del perjuicio ni su gravedad."
+UBICACIÓN: Parte III (Caso concreto), literal a, numerales 1.3, 1.5 a 1.12
+NOTA: La Corte rechaza el argumento de la accionante, planteado en la impugnación, de que la casación era una carga desproporcionada por falta de recursos económicos (1.5). El análisis de idoneidad de la casación se refiere a la sentencia de segunda instancia del Tribunal.
+ALERTA: La providencia no hace un análisis separado de subsidiariedad frente a la sentencia de primera instancia del Juzgado 47 Civil del Circuito. Las pretensiones de la tutela cubren ambas providencias (II.2 y III.1.11), y el análisis se centra en la sentencia del 19 de febrero de 2020.
+
+---
+
+CRITERIO: RG3
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: Parte III (Caso concreto), numeral 1.18
+NOTA: La Corte enuncia la inmediatez en la parte considerativa (II.3.5, literal b) pero no la analiza en el caso concreto, porque interrumpe el estudio tras resolver subsidiariedad y relevancia constitucional.
+
+---
+
+CRITERIO: RG4
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: Parte III (Caso concreto), numeral 1.18
+NOTA: El requisito se enuncia en II.3.5, literal c, pero no se analiza en el caso concreto.
+
+---
+
+CRITERIO: RG5
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: Parte III (Caso concreto), numeral 1.18
+NOTA: El requisito se enuncia en II.3.5, literal d, pero no se analiza en el caso concreto.
+
+---
+
+CRITERIO: RG6
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: Parte III (Caso concreto), numeral 1.18
+NOTA: El requisito se enuncia en II.3.5, literal f, pero no se analiza en el caso concreto.
+
+---
+
+CRITERIO: CE1
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: Parte III (Caso concreto), numeral 1.18
+NOTA: La parte no alegó este defecto y la Corte no se pronuncia sobre él.
+
+---
+
+CRITERIO: CE2
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: Parte III (Caso concreto), numeral 1.18
+NOTA: La parte no alegó este defecto y la Corte no se pronuncia sobre él.
+
+---
+
+CRITERIO: CE3
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Defecto fáctico. Los jueces de la jurisdicción ordinaria no valoraron el laudo arbitral del 9 de mayo de 2011, el cual declaró con efectos de cosa juzgada que entre Conexcel y Claro existió una única relación contractual de agencia comercial entre 1997 y 2010."
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: Parte I, numeral 2.2 (lo que alega la parte); parte III, numeral 1.18 (la Corte no continúa el estudio)
+NOTA: Este defecto lo alega la accionante y la Corte lo menciona en el problema jurídico (II.2.1), pero no determina si se configura.
+
+---
+
+CRITERIO: CE4
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: Parte III (Caso concreto), numeral 1.18
+NOTA: La parte no alegó este defecto y la Corte no se pronuncia sobre él.
+
+---
+
+CRITERIO: CE5
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: Parte III (Caso concreto), numeral 1.18
+NOTA: La parte no alegó este defecto y la Corte no se pronuncia sobre él.
+
+---
+
+CRITERIO: CE6
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: Parte III (Caso concreto), numeral 1.18
+NOTA: La parte no alegó este defecto y la Corte no se pronuncia sobre él.
+
+---
+
+CRITERIO: CE7
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Desconocimiento del precedente. Las autoridades judiciales accionadas no respetaron «la fuerza vinculante de las decisiones anteriores proferidas para dirimir el mismo conflicto entre las partes, con lo que se agredieron los derechos de Conexcel a la seguridad jurídica y confianza legítima basados en la existencia de un precedente horizontal vinculante para las partes contenido en el laudo arbitral»[14]."
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: Parte I, numeral 2.2 (lo que alega la parte); parte III, numeral 1.18 (la Corte no continúa el estudio)
+NOTA: Este defecto lo alega la accionante y la Corte lo menciona en el problema jurídico (II.2.1), pero no determina si se configura.
+
+---
+
+CRITERIO: CE8
+DETERMINACIÓN: no se examina
+NIVEL: I
+PASAJE: "Con fundamento en lo expuesto, la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia."
+UBICACIÓN: Parte III (Caso concreto), numeral 1.18
+NOTA: La parte no alegó este defecto y la Corte no se pronuncia sobre él.
+
+---
+
+CRITERIO: DECISIÓN
+DETERMINACIÓN: confirmación de los fallos de instancia que declararon improcedente la tutela
+NIVEL: T
+PASAJE: "CONFIRMAR las sentencias de tutela dictadas por la Sala de Casación Civil de la Corte Suprema de Justicia el 16 de julio de 2020 y Sala de Casación Laboral de la Corte Suprema de Justicia el 20 de septiembre del mismo año, que declararon la improcedencia de la acción de tutela de la referencia por no cumplir el requisito de subsidiariedad."
+PASAJE: "Por Secretaría General, LÍBRENSE las comunicaciones de que trata el artículo 36 del Decreto 2591 de 1991."
+UBICACIÓN: Parte III (Decisión), resuelve PRIMERO y SEGUNDO
+NOTA: La parte resolutiva se refiere solo a la subsidiariedad, aunque la Corte también consideró que no se cumple la relevancia constitucional (III.1.13).
+ALERTA: (1) La providencia registra "Con salvamento de voto" junto al nombre del magistrado Alberto Rojas Ríos; su contenido no consta en el texto entregado. (2) Hay inconsistencias internas, que se registran sin corregir. El numeral III.1.1 se refiere a "CEC contra el Juzgado Cuarto Civil del Circuito de Popayán y el Tribunal Superior de Popayán". El numeral III.1.2 fecha la segunda instancia de tutela el "2 de septiembre de 2020", mientras que I.6.1 y la resolutiva indican el 20 de septiembre de 2020. El numeral I.5.1 fecha la impugnación el "18 de noviembre de 2019", anterior a la tutela del 2 de julio de 2020. (3) La numeración de los numerales 1.1 y 4.8 está repetida en el texto.
+
+---
+
+RESERVADO A LA PERSONA
+- ¿La determinación de subsidiariedad frente a la sentencia del 19 de febrero de 2020 (casación) se extiende a la sentencia de primera instancia del Juzgado 47 Civil del Circuito, o exige ficha separada?
+- ¿La interrupción del estudio en el numeral 1.18 equivale a "no se examina" para los criterios RG3 a RG6 y CE1 a CE8, o debe leerse de otra forma?
+- ¿La razón de la "actuación omisiva o negligente" (numeral 1.13, iii) es un criterio autónomo de relevancia constitucional o una reiteración de la subsidiariedad?
+- ¿Cómo debe leerse la ausencia de pronunciamiento sobre la legitimación en la causa, cuando la Corte da trámite al fondo de los requisitos generales?
+- ¿Qué alcance tiene el salvamento de voto, cuyo contenido no está en el texto entregado?
+- ¿Cómo tratar las inconsistencias internas (Popayán, fechas, numeración) al citar la providencia?
