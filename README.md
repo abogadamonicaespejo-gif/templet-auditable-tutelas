@@ -53,6 +53,7 @@ El 1 de diciembre de 2026 se hizo una ejecución preliminar del templet v1 fuera
 
 ## Otros archivos
 
+- prototipo/templet_auditable_prototipo_v1.html: código del prototipo que contiene el templet v1, usado en la segunda iteración. El prototipo de la versión inicial (v0) está publicado en https://monicaespejolegal.com/templet-tutelas.
 - instrumento/templet_v1.txt: texto de las instrucciones (templet v1) que recibe el modelo.
 - referencia/codificacion_referencia.xlsx: codificación de referencia de los quince criterios en las seis sentencias, hecha por la autora el 1 de diciembre de 2026. La hizo una sola persona y no se presenta como codificación ciega.
 - indicadores_iteracion2_prototipo.xlsx: indicadores por ejecución y por criterio, y hoja «Verificacion» con la revisión de las fichas de la primera ejecución.
@@ -65,6 +66,7 @@ El 1 de diciembre de 2026 se hizo una ejecución preliminar del templet v1 fuera
 - Citas localizadas de forma literal: 362 de 365.
 - Afirmaciones respaldadas por el pasaje, primera ejecución: 80 de 84. Nivel de inferencia correcto: 84 de 84. Para esta revisión un asistente de IA propuso la valoración de cada ficha y la autora la revisó y decidió.
 - Sin parte resolutiva: exactitud 83 de 90; citas localizadas 114 de 114.
+- Rol del modelo y alertas (verificación de forma en las 18 respuestas): ninguna respuesta con expresiones de recomendación, lista «Reservado a la persona» en 18 de 18 y 112 alertas emitidas.
 - Matriz de confusión por clase de determinación (270 unidades): hoja «MatrizConfusion» del archivo de indicadores.
 
 
