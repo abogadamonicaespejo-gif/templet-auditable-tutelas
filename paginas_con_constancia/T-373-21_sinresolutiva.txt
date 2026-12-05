@@ -1,0 +1,162 @@
+Mónica Espejo, abogada especialista en propiedad intelectual y derecho informático
+Templet auditable
+Analiza tutelas contra providencias judiciales con inteligencia artificial generativa, con trazabilidad de las fuentes y verificación humana: cada determinación queda anclada a un pasaje de la sentencia y la página comprueba que ese pasaje exista.
+
+Mónica María Espejo Pérez, abogada. Propiedad intelectual, derecho digital y gobernanza de inteligencia artificial. monicaespejolegal.com
+
+Analizar una sentencia
+Esta herramienta usa inteligencia artificial generativa. La ficha la redacta un modelo de lenguaje (Claude, de Anthropic) a partir de la sentencia que usted entregue. Es un borrador de análisis documental para abogados: no es asesoría jurídica, no es un concepto y puede contener errores u omisiones. Antes de usarlo, citarlo o incorporarlo a un escrito, un abogado debe revisarlo frente a la sentencia completa.
+
+Úsela solo con sentencias publicadas por la Corte Constitucional. No suba escritos, expedientes ni documentos de clientes, ni datos personales o confidenciales. El análisis automático se ejecuta con su propia cuenta de Claude; esta página no guarda la sentencia ni la respuesta del modelo.
+
+Suba una sentencia de tutela (T) o de unificación (SU) de la Corte Constitucional que resuelva una tutela contra una providencia judicial. Puede estar en Word o en PDF. Use la versión pública y, cuando sea posible, suprima los datos de identificación de las partes.
+
+Elegir archivo
+Sentencia T-373 de 2021: 9.544 palabras leídas completas (texto pegado).
+Sin archivos seleccionados
+¿No tiene el archivo? Escriba el número de la sentencia, o pegue el enlace o el texto completo
+Ejemplo: SU-316 de 2023, T-416/18, el enlace de la sentencia o su texto completo
+
+ Continuar
+
+Entiendo que el resultado es un borrador generado con inteligencia artificial, que no constituye asesoría jurídica y que debe revisarlo un abogado antes de usarlo.
+Analizar
+El análisis usa Claude Sonnet 5.5, el modelo con el que se diseñó y probó el templet, y tarda entre uno y tres minutos. La primera vez, Claude pide permiso para usarse: acéptelo.
+
+Usar otra herramienta de IA
+Ficha de codificación: Sentencia T-373 de 2021
+Nuevo análisis
+15 de 15 criterios analizados
+21 de 21 citas encontradas en la sentencia
+2 alertas para revisar
+Determinación: cumple o no cumple en la legitimación y en los requisitos generales; configurado o no configurado en las causales específicas; no aplica cuando la sentencia indica que el criterio no corresponde al caso; no se examina cuando la sentencia no se pronuncia sobre él. Si la tutela ataca varias providencias, el criterio puede tener una fila por cada una. Nivel T: el pasaje lo dice de forma expresa. Nivel I: se infiere relacionando pasajes. Una cita «literal» aparece tal cual en la sentencia; «con diferencias de forma» coincide en palabras, pero no en puntuación, comillas o mayúsculas. Si la cita respalda la conclusión lo decide la persona: pulse «Ver en la sentencia» para leerla en su contexto.
+
+Criterio	Determinación de la Corte	Pasaje que la respalda	Nivel	Cita en la sentencia
+Requisitos generales de procedencia
+LC
+Legitimación en la causa	no se examina	Sin evidencia en la providencia.	I	Sin cita
+RG1
+Relevancia constitucional	no cumple	
+“la Sala considera que la acción de tutela objeto de revisión no cumple con el requisito de relevancia constitucional.”
+Ver en la sentencia
+“(i) versa sobre un asunto meramente legal, de connotación patrimonial y privada, (ii) no está de por medio la definición, alcance, contenido y goce de un derecho fundamental, y (iii) el proceso de tutela tiene origen en una actuación omisiva o negligente por parte de la sociedad accionante.”
+Ver en la sentencia
+“no es constitucionalmente relevante la presente acción de tutela en la medida en que no se observan actuaciones judiciales ostensiblemente arbitrarias que hagan procedente la intervención del juez constitucional.”
+III. Caso concreto, numerales 1.13 a 1.17 (literal b)
+Ver en la sentencia
+Alerta: Variante. El tercer criterio que la Corte aplica en el caso concreto (origen en la negligencia de la accionante) no coincide con el tercer criterio de SU-573 de 2019 que expone en el numeral 5.5 (la tutela no es instancia adicional para reabrir debates legales). Además, la Corte recalifica como "meramente legal" lo que la parte presentó como violación de derechos fundamentales.
+T	Sí, literal
+RG2
+Subsidiariedad	no cumple	
+“para la Sala Séptima de Revisión no cabe duda acerca de que la presente acción de tutela no cumple con el requisito de subsidiariedad.”
+Ver en la sentencia
+“el recurso extraordinario de casación constituía el mecanismo de defensa idóneo y eficaz para que Conexcel controvirtiera las supuestas irregularidades de la sentencia de segunda instancia emitida por la Sala Civil del Tribunal Superior de Bogotá.”
+Ver en la sentencia
+“en el presente caso se descarta la existencia de un perjuicio irremediable en razón a que Conexcel no argumentó cuál era la inminencia del perjuicio ni su gravedad.”
+III. Caso concreto, numerales 1.3, 1.5 a 1.12 (literal a)
+Ver en la sentencia
+Alerta: El análisis de idoneidad y eficacia de la casación se hace frente a la sentencia de segunda instancia. La providencia no distingue expresamente la situación de la sentencia de primera instancia del Juzgado 47 Civil del Circuito de Bogotá. Se registra una sola determinación común a ambas providencias.
+T	Sí, literal
+RG3
+Inmediatez	no se examina	
+“la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia.”
+III. Caso concreto, numeral 1.18
+Ver en la sentencia
+I	Sí, literal
+RG4
+Efecto decisivo de la irregularidad procesal	no se examina	
+“la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia.”
+III. Caso concreto, numeral 1.18
+Ver en la sentencia
+I	Sí, literal
+RG5
+Identificación de hechos y derechos	no se examina	
+“la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia.”
+III. Caso concreto, numeral 1.18
+Ver en la sentencia
+I	Sí, literal
+RG6
+No es una sentencia de tutela	no se examina	
+“la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia.”
+III. Caso concreto, numeral 1.18
+Ver en la sentencia
+I	Sí, literal
+Causales específicas de procedencia
+CE1
+Defecto orgánico	no se examina	
+“la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia.”
+III. Caso concreto, numeral 1.18
+Ver en la sentencia
+I	Sí, literal
+CE2
+Defecto procedimental	no se examina	
+“la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia.”
+III. Caso concreto, numeral 1.18
+Ver en la sentencia
+I	Sí, literal
+CE3
+Defecto fáctico	no se examina	
+“si las autoridades judiciales accionadas incurrieron en los defectos alegados (defecto fáctico y desconocimiento del precedente)”
+Ver en la sentencia
+“la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia.”
+II. Consideraciones, numeral 2.1; III. Caso concreto, numeral 1.18
+Ver en la sentencia
+I	Sí, literal
+CE4
+Defecto material o sustantivo	no se examina	
+“la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia.”
+III. Caso concreto, numeral 1.18
+Ver en la sentencia
+I	Sí, literal
+CE5
+Error inducido	no se examina	
+“la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia.”
+III. Caso concreto, numeral 1.18
+Ver en la sentencia
+I	Sí, literal
+CE6
+Decisión sin motivación	no se examina	
+“la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia.”
+III. Caso concreto, numeral 1.18
+Ver en la sentencia
+I	Sí, literal
+CE7
+Desconocimiento del precedente	no se examina	
+“si las autoridades judiciales accionadas incurrieron en los defectos alegados (defecto fáctico y desconocimiento del precedente)”
+Ver en la sentencia
+“la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia.”
+II. Consideraciones, numeral 2.1; III. Caso concreto, numeral 1.18
+Ver en la sentencia
+I	Sí, literal
+CE8
+Violación directa de la Constitución	no se examina	
+“la Corte Constitucional no seguirá estudiando los requisitos generales de procedencia.”
+III. Caso concreto, numeral 1.18
+Ver en la sentencia
+I	Sí, literal
+Decisión
+Confirmar los fallos de instancia que declararon improcedente la tutela
+“En consecuencia, confirmará las decisiones de los jueces de instancia que declararon improcedente la acción de tutela interpuesta por Conexcel contra el Juzgado 47 Civil del Circuito de Bogotá y la Sala Civil del Tribunal Superior de Bogotá.” Está en la sentencia, literal
+Ver en la sentencia
+Alerta: El numeral 1.1 del caso concreto menciona "CEC contra el Juzgado Cuarto Civil del Circuito de Popayán y el Tribunal Superior de Popayán", que no corresponde a las partes ni a las autoridades del expediente. Además, el texto fecha el fallo de segunda instancia el "2 de septiembre de 2020" en el numeral 1.1 del caso concreto y el "20 de septiembre de 2020" en el numeral 6.1 de los antecedentes. Se transcribe sin corregir.
+Reservado a la persona
+¿La Corte aplicó correctamente el requisito de subsidiariedad al exigir la casación frente a ambas providencias atacadas, incluida la de primera instancia?
+¿Es adecuado que el análisis de relevancia constitucional incorpore la negligencia de la accionante como tercer criterio, y no el que enunció en el numeral 5.5?
+¿Es suficiente la valoración probatoria de la Corte sobre la alegada falta de recursos para sufragar la casación?
+¿Qué efecto tiene que la Corte no haya analizado la inmediatez, el efecto decisivo, la identificación de hechos y derechos ni la exclusión de sentencias de tutela?
+¿Cómo debe tratarse la ausencia de pronunciamiento sobre la legitimación en la causa?
+¿Cómo deben tratarse las erratas del texto (Popayán, "CEC", fechas del fallo de segunda instancia) al usar esta providencia como fuente?
+Copiar la ficha para Excel
+Copiar la respuesta completa
+Ver la respuesta completa del modelo
+Constancia: Claude Sonnet 5.5 de Anthropic (claude-sonnet-5-5), desde esta página, con los parámetros por defecto de la plataforma y sin reutilizar respuestas guardadas, en 0:35 min. Fecha: 5 de diciembre de 2026. Propósito: borrador de análisis documental de la procedencia, para revisión de un abogado. Instrucciones: templet v1. Sentencia: Sentencia T-373 de 2021, 9.544 palabras, analizada completa.
+
+Condiciones de uso
+Ver el templet (las instrucciones que recibe el modelo)
+Herramienta de demostración. No constituye asesoría jurídica: la valoración de cada determinación y cualquier uso del resultado corresponden a quien lo revisa.
+
+Sigue los criterios de transparencia, verificación y control humano de la Sentencia T-323 de 2024 de la Corte Constitucional y toma como referencia el Acuerdo PCSJA24-12243 de 2024 del Consejo Superior de la Judicatura.
+
+Elaborado por Mónica María Espejo Pérez, abogada, con apoyo de inteligencia artificial generativa (Claude, Anthropic). monicaespejolegal.com · abogadamonicaespejo@gmail.com
+
+Pegue primero el enlace o el texto

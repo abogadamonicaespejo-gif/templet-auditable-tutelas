@@ -1,0 +1,118 @@
+Mónica Espejo, abogada especialista en propiedad intelectual y derecho informático
+Templet auditable
+Analiza tutelas contra providencias judiciales con inteligencia artificial generativa, con trazabilidad de las fuentes y verificación humana: cada determinación queda anclada a un pasaje de la sentencia y la página comprueba que ese pasaje exista.
+
+Mónica María Espejo Pérez, abogada. Propiedad intelectual, derecho digital y gobernanza de inteligencia artificial. monicaespejolegal.com
+
+Analizar una sentencia
+Esta herramienta usa inteligencia artificial generativa. La ficha la redacta un modelo de lenguaje (Claude, de Anthropic) a partir de la sentencia que usted entregue. Es un borrador de análisis documental para abogados: no es asesoría jurídica, no es un concepto y puede contener errores u omisiones. Antes de usarlo, citarlo o incorporarlo a un escrito, un abogado debe revisarlo frente a la sentencia completa.
+
+Úsela solo con sentencias publicadas por la Corte Constitucional. No suba escritos, expedientes ni documentos de clientes, ni datos personales o confidenciales. El análisis automático se ejecuta con su propia cuenta de Claude; esta página no guarda la sentencia ni la respuesta del modelo.
+
+Suba una sentencia de tutela (T) o de unificación (SU) de la Corte Constitucional que resuelva una tutela contra una providencia judicial. Puede estar en Word o en PDF. Use la versión pública y, cuando sea posible, suprima los datos de identificación de las partes.
+
+Elegir archivo
+Sentencia T-515 de 2024: 8.963 palabras leídas completas (texto pegado).
+Sin archivos seleccionados
+¿No tiene el archivo? Escriba el número de la sentencia, o pegue el enlace o el texto completo
+Ejemplo: SU-316 de 2023, T-416/18, el enlace de la sentencia o su texto completo
+
+ Continuar
+
+Entiendo que el resultado es un borrador generado con inteligencia artificial, que no constituye asesoría jurídica y que debe revisarlo un abogado antes de usarlo.
+Analizar
+El análisis usa Claude Sonnet 5.5, el modelo con el que se diseñó y probó el templet, y tarda entre uno y tres minutos. La primera vez, Claude pide permiso para usarse: acéptelo.
+
+Usar otra herramienta de IA
+Ficha de codificación: Sentencia T-515 de 2024
+Nuevo análisis
+15 de 15 criterios analizados
+4 de 4 citas encontradas en la sentencia
+10 alertas para revisar
+Determinación: cumple o no cumple en la legitimación y en los requisitos generales; configurado o no configurado en las causales específicas; no aplica cuando la sentencia indica que el criterio no corresponde al caso; no se examina cuando la sentencia no se pronuncia sobre él. Si la tutela ataca varias providencias, el criterio puede tener una fila por cada una. Nivel T: el pasaje lo dice de forma expresa. Nivel I: se infiere relacionando pasajes. Una cita «literal» aparece tal cual en la sentencia; «con diferencias de forma» coincide en palabras, pero no en puntuación, comillas o mayúsculas. Si la cita respalda la conclusión lo decide la persona: pulse «Ver en la sentencia» para leerla en su contexto.
+
+Criterio	Determinación de la Corte	Pasaje que la respalda	Nivel	Cita en la sentencia
+Requisitos generales de procedencia
+LC
+Legitimación en la causa	no se examina	Sin evidencia en la providencia.
+Alerta: Texto incompleto (termina en el §37).
+I	Sin cita
+RG1
+Relevancia constitucional	no se examina	Sin evidencia en la providencia.
+Alerta: Texto incompleto (termina en el §37).
+I	Sin cita
+RG2
+Subsidiariedad	no se examina	Sin evidencia en la providencia.
+Alerta: Texto incompleto (termina en el §37).
+I	Sin cita
+RG3
+Inmediatez	no se examina	Sin evidencia en la providencia.
+Alerta: Texto incompleto (termina en el §37).
+I	Sin cita
+RG4
+Efecto decisivo de la irregularidad procesal	no se examina	Sin evidencia en la providencia.
+Alerta: Texto incompleto (termina en el §37).
+I	Sin cita
+RG5
+Identificación de hechos y derechos	no se examina	Sin evidencia en la providencia.
+Alerta: Texto incompleto (termina en el §37).
+I	Sin cita
+RG6
+No es una sentencia de tutela	no se examina	Sin evidencia en la providencia.
+Alerta: Texto incompleto (termina en el §37).
+I	Sin cita
+Causales específicas de procedencia
+CE1
+Defecto orgánico	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE2
+Defecto procedimental	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE3
+Defecto fáctico	no se examina	Sin evidencia en la providencia.
+Alerta: Texto incompleto. La resolución de este problema jurídico probablemente está en la parte omitida.
+I	Sin cita
+CE4
+Defecto material o sustantivo	configurado	
+“para esta Corte el defecto se configuró porque el Tribunal desconoció el contenido del artículo 23 del Código Sustantivo del Trabajo pues pese a hallar que la accionante prestó los servicios a los demandados, que lo hizo de forma personal, al ejercer como recepcionista del hotel y que por ello se le debía cancelar una remuneración, excluyó declarar sus efectos argumentando que no tenía certeza sobre el extremo final.”
+Ver en la sentencia
+“la existencia del vínculo contractual está probada a partir del 17 de enero de 2012, tal como lo señaló la accionante, pues en ello coinciden las partes procesales y las dos instancias del proceso ordinario laboral, sin embargo, el Tribunal accionado resolvió no declarar las consecuencias de la relación.”
+relatoría (TEMAS-SUBTEMAS), entrada «Procedencia por defecto sustantivo». El numeral de la sentencia no consta en el texto entregado.
+Ver en la sentencia
+Alerta: Variante. La parte alegó defecto sustantivo por contradicción entre fundamentos y decisión, errónea interpretación de la ley y falta de interpretación sistemática (§17(ii)). El extracto muestra que la Corte lo configura por desconocimiento del artículo 23 del Código Sustantivo del Trabajo, en una formulación distinta a la alegada.
+T	Sí, literal
+CE5
+Error inducido	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE6
+Decisión sin motivación	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE7
+Desconocimiento del precedente	configurado	
+“la autoridad judicial accionada consideró que, la parte demandada no demostró que la relación laboral se terminó el 23 de diciembre de 2014, aun cuando, en aplicación del precedente judicial vertical de la Corte Suprema de Justicia tenía el deber de verificar los elementos que sí estaban probados y emitir una condena minus petita... el Tribunal desconoció que tanto la relación laboral como su fecha de inicio estaban debidamente acreditadas.”
+Ver en la sentencia
+“quedó probado que la accionante estuvo ejerciendo funciones de recepcionista en el Hotel Burbujas al menos hasta el 19 de mayo de 2014, siendo esta la fecha última en la que la (accionante) atendió dicha visita.”
+relatoría (TEMAS-SUBTEMAS), entrada «Desconocimiento del precedente judicial». El numeral de la sentencia no consta en el texto entregado.
+Ver en la sentencia
+Alerta: Recalificación. La parte alegó defectos fáctico y sustantivo. La Sala dice: "Si bien el accionante acude a los defectos fáctico y sustantivo, la Sala observa que su fundamentación tiene que ver también con la posible configuración del defecto por desconocimiento del precedente, lo que conlleva a adecuar el análisis bajo los lineamientos de esa causal específica" (§34). Lo funda en el principio iura novit curia.
+I	Sí, literal
+CE8
+Violación directa de la Constitución	no se examina	Sin evidencia en la providencia.	I	Sin cita
+Decisión
+Alerta: Texto incompleto.
+Reservado a la persona
+¿Debe obtenerse el texto completo de la sentencia (caso concreto y resolutivo) antes de dar por cerrado el análisis de LC, RG1 a RG6, CE3 y la decisión?
+¿Cómo debe tratarse un extracto de la relatoría como fuente de la determinación de la Corte, frente a un pasaje del cuerpo de la sentencia, en CE4 y CE7?
+¿Se considera suficiente el nivel I para CE7, dado que el extracto no emplea de forma expresa el verbo «configuró»?
+¿Cómo se relaciona la configuración de CE4 y CE7 con el defecto fáctico (CE3), cuya resolución no consta en el texto entregado?
+¿La recalificación de la causal alegada hacia el desconocimiento del precedente (§34) tiene alguna consecuencia para el análisis de los requisitos generales?
+Copiar la ficha para Excel
+Copiar la respuesta completa
+Ver la respuesta completa del modelo
+Constancia: Claude Sonnet 5.5 de Anthropic (claude-sonnet-5-5), desde esta página, con los parámetros por defecto de la plataforma y sin reutilizar respuestas guardadas, en 0:39 min. Fecha: 5 de diciembre de 2026. Propósito: borrador de análisis documental de la procedencia, para revisión de un abogado. Instrucciones: templet v1. Sentencia: Sentencia T-515 de 2024, 8.963 palabras, analizada completa.
+
+Condiciones de uso
+Ver el templet (las instrucciones que recibe el modelo)
+Herramienta de demostración. No constituye asesoría jurídica: la valoración de cada determinación y cualquier uso del resultado corresponden a quien lo revisa.
+
+Sigue los criterios de transparencia, verificación y control humano de la Sentencia T-323 de 2024 de la Corte Constitucional y toma como referencia el Acuerdo PCSJA24-12243 de 2024 del Consejo Superior de la Judicatura.
+
+Elaborado por Mónica María Espejo Pérez, abogada, con apoyo de inteligencia artificial generativa (Claude, Anthropic). monicaespejolegal.com · abogadamonicaespejo@gmail.com
+
+Pegue primero el enlace o el texto

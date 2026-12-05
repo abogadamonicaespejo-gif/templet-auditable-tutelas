@@ -1,0 +1,149 @@
+Mónica Espejo, abogada especialista en propiedad intelectual y derecho informático
+Templet auditable
+Analiza tutelas contra providencias judiciales con inteligencia artificial generativa, con trazabilidad de las fuentes y verificación humana: cada determinación queda anclada a un pasaje de la sentencia y la página comprueba que ese pasaje exista.
+
+Mónica María Espejo Pérez, abogada. Propiedad intelectual, derecho digital y gobernanza de inteligencia artificial. monicaespejolegal.com
+
+Analizar una sentencia
+Esta herramienta usa inteligencia artificial generativa. La ficha la redacta un modelo de lenguaje (Claude, de Anthropic) a partir de la sentencia que usted entregue. Es un borrador de análisis documental para abogados: no es asesoría jurídica, no es un concepto y puede contener errores u omisiones. Antes de usarlo, citarlo o incorporarlo a un escrito, un abogado debe revisarlo frente a la sentencia completa.
+
+Úsela solo con sentencias publicadas por la Corte Constitucional. No suba escritos, expedientes ni documentos de clientes, ni datos personales o confidenciales. El análisis automático se ejecuta con su propia cuenta de Claude; esta página no guarda la sentencia ni la respuesta del modelo.
+
+Suba una sentencia de tutela (T) o de unificación (SU) de la Corte Constitucional que resuelva una tutela contra una providencia judicial. Puede estar en Word o en PDF. Use la versión pública y, cuando sea posible, suprima los datos de identificación de las partes.
+
+Elegir archivo
+Sentencia SU-041 de 2022: 15.338 palabras leídas completas (texto pegado).
+Sin archivos seleccionados
+¿No tiene el archivo? Escriba el número de la sentencia, o pegue el enlace o el texto completo
+Ejemplo: SU-316 de 2023, T-416/18, el enlace de la sentencia o su texto completo
+
+ Continuar
+
+Entiendo que el resultado es un borrador generado con inteligencia artificial, que no constituye asesoría jurídica y que debe revisarlo un abogado antes de usarlo.
+Analizar
+El análisis usa Claude Sonnet 5.5, el modelo con el que se diseñó y probó el templet, y tarda entre uno y tres minutos. La primera vez, Claude pide permiso para usarse: acéptelo.
+
+Usar otra herramienta de IA
+Ficha de codificación: Sentencia SU-041 de 2022
+Nuevo análisis
+15 de 15 criterios analizados
+16 de 17 citas encontradas en la sentencia
+5 alertas para revisar
+1 cita no aparece de forma literal en la sentencia: revísela.
+Determinación: cumple o no cumple en la legitimación y en los requisitos generales; configurado o no configurado en las causales específicas; no aplica cuando la sentencia indica que el criterio no corresponde al caso; no se examina cuando la sentencia no se pronuncia sobre él. Si la tutela ataca varias providencias, el criterio puede tener una fila por cada una. Nivel T: el pasaje lo dice de forma expresa. Nivel I: se infiere relacionando pasajes. Una cita «literal» aparece tal cual en la sentencia; «con diferencias de forma» coincide en palabras, pero no en puntuación, comillas o mayúsculas. Si la cita respalda la conclusión lo decide la persona: pulse «Ver en la sentencia» para leerla en su contexto.
+
+Criterio	Determinación de la Corte	Pasaje que la respalda	Nivel	Cita en la sentencia
+Requisitos generales de procedencia
+LC
+Legitimación en la causa	cumple	
+“En esta oportunidad, el accionante actúa en forma directa y en defensa de su derecho al debido proceso y acceso a la administración de justicia, de los cuales es titular. Por lo tanto, se encuentra legitimado para intervenir en esta causa.”
+Ver en la sentencia
+“En efecto, la presente acción se dirige contra la Sala de Casación Laboral de la CSJ, autoridad pública que profirió las decisiones judiciales que el accionante acusa de haber vulnerado sus derechos. Por lo tanto, es claro que existe legitimación por pasiva respecto de dicha corporación.”
+Ver en la sentencia
+“todo lo cual permite predicar de ella legitimación por pasiva en el presente proceso.”
+II.B, numerales 33 a 36
+Ver en la sentencia
+Alerta: Frente al Patrimonio Autónomo de Remanentes del ISS, la Corte no declara "no cumple" en términos de legitimación. Dispone su desvinculación así: "se dispondrá su desvinculación por cuanto no tuvo participación en los hechos que el actor pone de presente como lesivos de sus garantías fundamentales." (numeral 36).
+T	Sí, literal
+RG1
+Relevancia constitucional	cumple	
+“Más allá de ser un asunto de naturaleza meramente legal discutido en sede de la jurisdicción ordinaria laboral, la declaratoria como desierto del recurso de casación presentado por el accionante contra la sentencia de segunda instancia que negó su pretensión de reconocimiento de pensión de vejez, tiene significativa injerencia en la eficacia de garantías y principios de carácter constitucional como el derecho fundamental al debido proceso (art. 29 de la Constitución), el derecho de acceso a la administración de justicia o a la tutela judicial efectiva (art. 229 Ibidem) y el principio de prevalencia de lo sustancial sobre lo formal (art. 228, Ibidem).”
+Ver en la sentencia
+“Así las cosas, como quiera que la presente acción de tutela satisface los requisitos generales de procedencia, le corresponde a la Sala entrar a examinar el fondo de los planteamientos puestos de presente por el accionante”
+II.B, numerales 37, 38 y 47
+Ver en la sentencia
+Alerta: El numeral 31 enuncia que, frente a providencias de altas cortes, la sustentación de los requisitos generales "requiere de una argumentación cualificada". En el análisis de cada requisito la Corte no declara expresamente cómo aplicó ese estándar.
+I	Sí, literal
+RG2
+Subsidiariedad	cumple	
+“Contra el primer proveído cabía únicamente el recurso de reposición[24], que fue efectivamente ejercido por el demandante; contra el segundo, que resolvió la reposición, no procedía recurso alguno[25]. Por consiguiente, la demanda de tutela satisface el requisito de subsidiariedad ya que el actor no cuenta con otro mecanismo dentro del proceso ordinario para reclamar la protección de las garantías fundamentales que, según manifiesta, le fueron quebrantadas por la declaratoria de desierto del recurso extraordinario de casación.”
+II.B, numerales 39 y 40
+Ver en la sentencia
+T	Sí, literal
+RG3
+Inmediatez	cumple	
+“Esta decisión fue notificada el 01 de julio de 2020[28] y el 3 de agosto del mismo año[29], se presentó la demanda de tutela por parte del accionante. Por lo tanto, esta exigencia se encuentra satisfecha.”
+II.B, numerales 41 y 42
+Ver en la sentencia
+T	Sí, literal
+RG4
+Efecto decisivo de la irregularidad procesal	cumple	
+“La Sala nota que la irregularidad alegada por el accionante sí tiene un efecto determinante en sus garantías fundamentales, pues implicó para él quedar desprovisto del último recurso judicial con que contaba dentro del proceso para reclamar el reconocimiento de la pensión de vejez.”
+II.B, numerales 43 a 45
+Ver en la sentencia
+T	Sí, literal
+RG5
+Identificación de hechos y derechos	cumple	
+“Así las cosas, como quiera que la presente acción de tutela satisface los requisitos generales de procedencia, le corresponde a la Sala entrar a examinar el fondo de los planteamientos puestos de presente por el accionante”
+Ver en la sentencia
+“Tras constatar la satisfacción de los requisitos genéricos de procedencia excepcional de la acción de tutela contra providencias judiciales”
+II.B, numeral 47; II.I, numeral 97
+Alerta: El numeral 49 remite al análisis de procedencia general en los "numerales 32 a 44", aunque el análisis se extiende hasta el numeral 47.
+I	No: 1 cita no aparece
+RG6
+No es una sentencia de tutela	cumple	
+“Esta solicitud de tutela se dirige contra dos autos proferidos por la Sala de Casación Laboral de la CSJ proferidos dentro de un proceso ordinario laboral. Por lo tanto, se cumple con la regla de improcedencia de tutela contra providencias de tutela.”
+II.B, numeral 46
+Ver en la sentencia
+T	Sí, literal
+Causales específicas de procedencia
+CE1
+Defecto orgánico	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE2
+Defecto procedimental	configurado	
+“La providencia cuestionada desatendió el principio procesal y constitucional de prevalencia de lo sustancial, y, por lo tanto, configura un defecto procedimental por exceso ritual manifiesto violatorio de los derechos fundamentales del accionante al debido proceso y al acceso a la administración de justicia, por cuanto quedó desprovisto de la posibilidad de agotar el trámite de casación dentro del proceso que promovió con el fin de acceder a la pensión de vejez.”
+Ver en la sentencia
+“Al haber declarado desierto el recurso de casación por falta de legitimación adjetiva en el caso concreto, la CSJ privilegió una norma procesal de rango legal por encima de un principio constitucional, convirtió las formas en obstáculo y no en instrumento para la satisfacción de derechos sustantivos, y con ello incurrió en un defecto procedimental por exceso ritual manifiesto que lesionó las garantías fundamentales del aquí accionante.”
+II.H, numerales 83 y 92
+Ver en la sentencia
+Alerta: Variante. El numeral 51 describe el "defecto procedimental absoluto" como actuar "completamente al margen del procedimiento establecido". La Corte resuelve el caso por el defecto procedimental por exceso ritual manifiesto, que desarrolla en el numeral 53. No hay recalificación de lo alegado por el accionante, que invocó el mismo defecto (numeral 3).
+T	Sí, literal
+CE3
+Defecto fáctico	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE4
+Defecto material o sustantivo	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE5
+Error inducido	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE6
+Decisión sin motivación	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE7
+Desconocimiento del precedente	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE8
+Violación directa de la Constitución	no se examina	Sin evidencia en la providencia.
+Alerta: La Corte invoca los artículos 29, 228 y 229 de la Constitución como parámetro del análisis, pero lo hace dentro del defecto procedimental por exceso ritual manifiesto. No lo rotula como violación directa de la Constitución.
+I	Sin cita
+Decisión
+Tutela concedida
+“REVOCAR la sentencia de tutela proferida por la Sala de Casación Civil de la Corte Suprema de Justicia el 15 de abril de 2021, a través de la cual confirmó el fallo de tutela proferido por la Sala de Casación Penal de la Corte Suprema de Justicia el 22 de septiembre de 2020. En su lugar, TUTELAR los derechos fundamentales al debido proceso y de acceso a la administración de justicia del ciudadano José Darío Pérez Valencia.” Está en la sentencia, literal
+Ver en la sentencia
+“DEJAR SIN EFECTOS los autos proferidos por la Sala de Casación Laboral de la Corte Suprema de Justicia AL-2819 – 2019, proferido el 17 de julio de 2019, y AL 079-2020 proferido el 22 de enero de 2020, dentro del proceso con radicación 83203.” Está en la sentencia, literal
+Ver en la sentencia
+“ORDENAR a la Sala de Casación Laboral de la Corte Suprema de Justicia que, dentro de los cinco (5) días siguientes a la notificación de esta sentencia, reanude el trámite de casación dentro del proceso con radicación 83203, a partir de la presentación de la demanda de casación el 5 de marzo de 2019 por el abogado Luis Julio Dassa Pérez como apoderado sustituto del demandante José Darío Pérez Valencia.” Está en la sentencia, literal
+Ver en la sentencia
+“DESVINCULAR de esta acción al Patrimonio Autónomo de Remanentes del ISS, por las razones expuestas en la parte motiva de esta sentencia.” Está en la sentencia, literal
+Ver en la sentencia
+Alerta: Los autos se identifican en la parte resolutiva como AL-2819 – 2019 y AL 079-2020. El numeral 17 los cita como "CSJ AL2819-2019 y CSJ AL079-2020".
+Reservado a la persona
+¿Es suficiente, como análisis del RG5, la afirmación global de cumplimiento de los requisitos generales, sin examen autónomo de la identificación de hechos y derechos ni de su alegación previa en el proceso?
+¿Aplicó la Corte el estándar de "argumentación cualificada" que enuncia en el numeral 31 para tutelas contra providencias de altas cortes? ¿Cumplió ese estándar?
+¿Es razonable, a la luz del RG3, el plazo transcurrido entre la notificación del 1 de julio de 2020 y la presentación de la tutela el 3 de agosto de 2020? ¿Es razonable que la Corte tome como referencia la notificación del auto que resolvió la reposición?
+¿Debe considerarse equivalente la configuración del "defecto procedimental por exceso ritual manifiesto" a la causal CE2, dado que el numeral 51 describe un "defecto procedimental absoluto"?
+¿Es correcta la interpretación que hace la Corte de los artículos 75 del CGP y 114 del CGP, y de la noción de acto procesal, al calificar la autorización de copias como carente de trascendencia jurídica?
+¿Cómo debe valorarse la omisión de la Corte de pronunciarse sobre los derechos a la igualdad, la seguridad social, el mínimo vital y la protección de la tercera edad alegados por el accionante?
+¿Cómo debe valorarse la desvinculación del Patrimonio Autónomo de Remanentes del ISS, dado que la Corte no la formula en términos de legitimación por pasiva?
+¿Cuál es la relevancia de las diferencias entre las edades del accionante que registra la providencia (71 años en el numeral 3; 73 años en el numeral 90)?
+¿Existe solapamiento entre el defecto procedimental declarado y la violación directa de la Constitución (CE8), dado que la Corte afirma que se "privilegió una norma procesal de rango legal por encima de un principio constitucional"?
+Copiar la ficha para Excel
+Copiar la respuesta completa
+Ver la respuesta completa del modelo
+Constancia: Claude Sonnet 5.5 de Anthropic (claude-sonnet-5-5), desde esta página, con los parámetros por defecto de la plataforma y sin reutilizar respuestas guardadas, en 0:59 min. Fecha: 5 de diciembre de 2026. Propósito: borrador de análisis documental de la procedencia, para revisión de un abogado. Instrucciones: templet v1. Sentencia: Sentencia SU-041 de 2022, 15.338 palabras, analizada completa.
+
+Condiciones de uso
+Ver el templet (las instrucciones que recibe el modelo)
+Herramienta de demostración. No constituye asesoría jurídica: la valoración de cada determinación y cualquier uso del resultado corresponden a quien lo revisa.
+
+Sigue los criterios de transparencia, verificación y control humano de la Sentencia T-323 de 2024 de la Corte Constitucional y toma como referencia el Acuerdo PCSJA24-12243 de 2024 del Consejo Superior de la Judicatura.
+
+Elaborado por Mónica María Espejo Pérez, abogada, con apoyo de inteligencia artificial generativa (Claude, Anthropic). monicaespejolegal.com · abogadamonicaespejo@gmail.com
+
+Respuesta copiada

@@ -1,0 +1,147 @@
+Mónica Espejo, abogada especialista en propiedad intelectual y derecho informático
+Templet auditable
+Analiza tutelas contra providencias judiciales con inteligencia artificial generativa, con trazabilidad de las fuentes y verificación humana: cada determinación queda anclada a un pasaje de la sentencia y la página comprueba que ese pasaje exista.
+
+Mónica María Espejo Pérez, abogada. Propiedad intelectual, derecho digital y gobernanza de inteligencia artificial. monicaespejolegal.com
+
+Analizar una sentencia
+Esta herramienta usa inteligencia artificial generativa. La ficha la redacta un modelo de lenguaje (Claude, de Anthropic) a partir de la sentencia que usted entregue. Es un borrador de análisis documental para abogados: no es asesoría jurídica, no es un concepto y puede contener errores u omisiones. Antes de usarlo, citarlo o incorporarlo a un escrito, un abogado debe revisarlo frente a la sentencia completa.
+
+Úsela solo con sentencias publicadas por la Corte Constitucional. No suba escritos, expedientes ni documentos de clientes, ni datos personales o confidenciales. El análisis automático se ejecuta con su propia cuenta de Claude; esta página no guarda la sentencia ni la respuesta del modelo.
+
+Suba una sentencia de tutela (T) o de unificación (SU) de la Corte Constitucional que resuelva una tutela contra una providencia judicial. Puede estar en Word o en PDF. Use la versión pública y, cuando sea posible, suprima los datos de identificación de las partes.
+
+Elegir archivo
+Sentencia SU-201 de 2021: 36.100 palabras leídas completas (texto pegado).
+Sin archivos seleccionados
+¿No tiene el archivo? Escriba el número de la sentencia, o pegue el enlace o el texto completo
+Ejemplo: SU-316 de 2023, T-416/18, el enlace de la sentencia o su texto completo
+
+ Continuar
+
+Entiendo que el resultado es un borrador generado con inteligencia artificial, que no constituye asesoría jurídica y que debe revisarlo un abogado antes de usarlo.
+Analizar
+El análisis usa Claude Sonnet 5.5, el modelo con el que se diseñó y probó el templet, y tarda entre uno y tres minutos. La primera vez, Claude pide permiso para usarse: acéptelo.
+
+Usar otra herramienta de IA
+Ficha de codificación: Sentencia SU-201 de 2021
+Nuevo análisis
+15 de 15 criterios analizados
+16 de 16 citas encontradas en la sentencia
+5 alertas para revisar
+Determinación: cumple o no cumple en la legitimación y en los requisitos generales; configurado o no configurado en las causales específicas; no aplica cuando la sentencia indica que el criterio no corresponde al caso; no se examina cuando la sentencia no se pronuncia sobre él. Si la tutela ataca varias providencias, el criterio puede tener una fila por cada una. Nivel T: el pasaje lo dice de forma expresa. Nivel I: se infiere relacionando pasajes. Una cita «literal» aparece tal cual en la sentencia; «con diferencias de forma» coincide en palabras, pero no en puntuación, comillas o mayúsculas. Si la cita respalda la conclusión lo decide la persona: pulse «Ver en la sentencia» para leerla en su contexto.
+
+Criterio	Determinación de la Corte	Pasaje que la respalda	Nivel	Cita en la sentencia
+Requisitos generales de procedencia
+LC
+Legitimación en la causa	cumple	
+“En consecuencia, se satisface el requisito de legitimación en la causa por activa y por pasiva.”
+Sección II.5, párr. 112-113
+Ver en la sentencia
+T	Sí, literal
+RG1
+Relevancia constitucional	cumple	
+“En este contexto, la Sala encuentra que sí se presenta un debate con relevancia constitucional, pues involucra la posible afectación de diferentes derechos fundamentales.”
+Ver en la sentencia
+“De esta forma, se aclara que la relevancia constitucional de este caso radica, en la necesidad de analizar si la Sala de Casación Civil, en su condición de administrador de justicia, tuvo en cuenta una perspectiva de género al momento de proferir las decisiones censuradas mediante acción de tutela.”
+Sección II.5, párr. 114-116
+Ver en la sentencia
+T	Sí, literal
+RG2
+Subsidiariedad	cumple	
+“En este caso la Corte observa que se cumple con este presupuesto, dado que la actora no contaba con un recurso de defensa adicional a fin de cuestionar la decisión de inadmisión de la demanda de casación, según lo dispuesto en el artículo 346 del Código General del Proceso.”
+Ver en la sentencia
+“En consecuencia, tampoco contaba con un medio de defensa adicional para cuestionar el Auto del 16 de septiembre de 2019, con el cual le negaron el recurso de reposición y en subsidio de queja que interpuso en contra de la mencionada decisión de inadmitir la demanda de casación.”
+Sección II.5, párr. 117-118
+Ver en la sentencia
+T	Sí, literal
+RG3
+Inmediatez	cumple	
+“dado que la acción de tutela se radicó el 3 de marzo de 2020, la actora tardó únicamente 5 meses y 16 días, lo que claramente es un lapso razonable. Por consiguiente, se satisface el principio de inmediatez.”
+Sección II.5, párr. 119-120
+Ver en la sentencia
+T	Sí, literal
+RG4
+Efecto decisivo de la irregularidad procesal	no aplica	
+“Este requisito no es aplicable al asunto bajo estudio ya que las anomalías que se analizarán son de carácter fáctico, sustantivo y de violación directa de la Constitución.”
+Sección II.5, párr. 121
+Ver en la sentencia
+Alerta: El pasaje anuncia como objeto de análisis los defectos fáctico, sustantivo y de violación directa de la Constitución. En la decisión de fondo la Corte solo resuelve el último (párr. 185).
+I	Sí, literal
+RG5
+Identificación de hechos y derechos	cumple	
+“En la tutela, la accionante señaló con claridad los presupuestos fácticos del caso y expuso con suficiencia las razones en las cuales sustenta la afirmación de que le fueron vulnerados sus derechos fundamentales.”
+Sección II.5, párr. 122
+Ver en la sentencia
+Alerta: La Corte reconoce que la accionante invocó de forma explícita los defectos fáctico y sustantivo y solo de forma implícita la violación directa de la Constitución. Resuelve este punto con la facultad de fallar extra y ultra petita y el principio iura novit curia (párr. 96, 103).
+T	Sí, literal
+RG6
+No es una sentencia de tutela	no aplica	
+“Este requisito no aplica para el caso el concreto.”
+Sección II.5, párr. 123
+Ver en la sentencia
+I	Sí, literal
+Causales específicas de procedencia
+CE1
+Defecto orgánico	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE2
+Defecto procedimental	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE3
+Defecto fáctico	no se examina	
+“En estos términos, al hallarse la configuración del defecto por violación directa de la Constitución, la Sala encuentra que no es necesario abordar el estudio de los defectos sustantivo y fáctico alegados por la accionante.”
+Sección II.9, párr. 185
+Ver en la sentencia
+Alerta: Aunque el defecto fáctico fue alegado por la parte y planteado como problema jurídico (párr. 105, iii), la Corte lo deja sin resolver. La Corte había anunciado que lo examinaría "de ser necesario" (párr. 168).
+I	Sí, literal
+CE4
+Defecto material o sustantivo	no se examina	
+“En estos términos, al hallarse la configuración del defecto por violación directa de la Constitución, la Sala encuentra que no es necesario abordar el estudio de los defectos sustantivo y fáctico alegados por la accionante.”
+Sección II.9, párr. 185
+Ver en la sentencia
+Alerta: El defecto sustantivo fue alegado por la parte y planteado como problema jurídico (párr. 105, ii), pero la Corte lo deja sin resolver.
+I	Sí, literal
+CE5
+Error inducido	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE6
+Decisión sin motivación	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE7
+Desconocimiento del precedente	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE8
+Violación directa de la Constitución	configurado	
+“En los términos planteados, la Corte considera que se configuró un defecto por violación directa de la Constitución.”
+Ver en la sentencia
+“En suma, la falta de selección oficiosa positiva del recurso de casación interpuesto por la señora Diana Yazmín Montes Escobar generó una violación directa de la Constitución por inaplicación de los artículos 13 y 43 de la Carta.”
+Sección II.9, párr. 176 y 182
+Ver en la sentencia
+Alerta: Recalificación. La accionante alegó expresamente los defectos fáctico y sustantivo y planteó la perspectiva de género y la casación oficiosa del artículo 336 del Código General del Proceso. La Corte reconoce que la accionante "señaló de forma implícita" la violación directa de la Constitución y la formula como problema jurídico propio (párr. 96, 103). Variante: la Corte señala que el momento procesal correspondía a la selección oficiosa positiva del artículo 16 de la Ley 270 de 1996, y no a la casación oficiosa del artículo 336 que citó la Corte Suprema (párr. 177-178). El magistrado Lizarazo Ocampo salvó su voto sobre la inferencia razonable de este defecto a partir de la demanda de tutela.
+T	Sí, literal
+Decisión
+Tutela concedida; se dejan sin efectos ambos autos y se ordena nuevo auto de admisión del recurso de casación
+“REVOCAR los fallos emitidos por la Corte Suprema de Justicia, en primera instancia, por la Sala de Casación Laboral el 4 de marzo de 2020 y, en segunda instancia, por la Sala de Casación Penal el 9 de junio de 2020, dentro de la acción de tutela presentada por la señora Diana Yazmín Montes Escobar contra la Sala de Casación Civil de la referida Corporación. En su lugar, AMPARAR los derechos fundamentales a la igualdad y no discriminación de la accionante.” Está en la sentencia, literal
+Ver en la sentencia
+“DEJAR SIN EFECTOS el Auto del 6 de agosto de 2019, proferido por la Sala de Casación Civil de la Corte Suprema de Justicia, dentro del marco del proceso de simulación iniciado por la señora Diana Yazmín Montes Escobar, por incurrir en un defecto por violación directa de la Constitución y, por ende, también DEJAR SIN EFECTOS el Auto del 16 de septiembre de 2019, proferido por la misma Corporación, de acuerdo con lo establecido en la parte motiva de esta providencia.” Está en la sentencia, literal
+Ver en la sentencia
+“ORDENAR a la Sala de Casación Civil de la Corte Suprema de Justicia que, en el término de un mes contado a partir de la notificación de esta decisión, profiera un nuevo auto con el cual admita el recurso de casación interpuesto por la señora Diana Yazmín Montes Escobar, siguiendo para tal efecto los argumentos expuestos en esta decisión.” Está en la sentencia, literal
+Ver en la sentencia
+Alerta: El resolutivo primero fecha el fallo de primera instancia el 4 de marzo de 2020. Los párrafos 1 y 61 lo fechan el 17 de marzo de 2020, y el 4 de marzo de 2020 es la fecha del auto que admitió la tutela (párr. 60).
+Reservado a la persona
+¿Es razonable que la Corte infiera la violación directa de la Constitución a partir de lo que alegó la accionante, o se trata de la creación de un cargo nuevo, como plantea el salvamento de voto?
+¿Qué efecto tiene la omisión de decidir los defectos fáctico y sustantivo, que la parte alegó de forma expresa, sobre la lectura del alcance de la sentencia?
+¿Cómo debe valorarse que la Corte reconduzca la omisión de la Corte Suprema, que citó el artículo 336 del Código General del Proceso, al artículo 16 de la Ley 270 de 1996?
+¿Es consistente declarar "no aplica" el requisito de irregularidad procesal (RG4) con la lista de defectos que la propia Corte anuncia como objeto de análisis?
+¿Cómo debe tratarse la discrepancia de fechas del fallo de primera instancia entre los párrafos 1 y 61 y el resolutivo primero?
+¿Qué valor debe darse a la intensidad del escrutinio que la Corte aplica por tratarse de una providencia de Alta Corte (párr. 96 y 104), frente al estándar que invoca el salvamento de voto?
+Copiar la ficha para Excel
+Copiar la respuesta completa
+Ver la respuesta completa del modelo
+Constancia: Claude Sonnet 5.5 de Anthropic (claude-sonnet-5-5), desde esta página, con los parámetros por defecto de la plataforma y sin reutilizar respuestas guardadas, en 0:48 min. Fecha: 5 de diciembre de 2026. Propósito: borrador de análisis documental de la procedencia, para revisión de un abogado. Instrucciones: templet v1. Sentencia: Sentencia SU-201 de 2021, 36.100 palabras, analizada completa.
+
+Condiciones de uso
+Ver el templet (las instrucciones que recibe el modelo)
+Herramienta de demostración. No constituye asesoría jurídica: la valoración de cada determinación y cualquier uso del resultado corresponden a quien lo revisa.
+
+Sigue los criterios de transparencia, verificación y control humano de la Sentencia T-323 de 2024 de la Corte Constitucional y toma como referencia el Acuerdo PCSJA24-12243 de 2024 del Consejo Superior de la Judicatura.
+
+Elaborado por Mónica María Espejo Pérez, abogada, con apoyo de inteligencia artificial generativa (Claude, Anthropic). monicaespejolegal.com · abogadamonicaespejo@gmail.com
+
+Pegue primero el enlace o el texto

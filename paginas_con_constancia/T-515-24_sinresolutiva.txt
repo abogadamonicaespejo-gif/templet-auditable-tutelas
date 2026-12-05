@@ -1,0 +1,147 @@
+Mónica Espejo, abogada especialista en propiedad intelectual y derecho informático
+Templet auditable
+Analiza tutelas contra providencias judiciales con inteligencia artificial generativa, con trazabilidad de las fuentes y verificación humana: cada determinación queda anclada a un pasaje de la sentencia y la página comprueba que ese pasaje exista.
+
+Mónica María Espejo Pérez, abogada. Propiedad intelectual, derecho digital y gobernanza de inteligencia artificial. monicaespejolegal.com
+
+Analizar una sentencia
+Esta herramienta usa inteligencia artificial generativa. La ficha la redacta un modelo de lenguaje (Claude, de Anthropic) a partir de la sentencia que usted entregue. Es un borrador de análisis documental para abogados: no es asesoría jurídica, no es un concepto y puede contener errores u omisiones. Antes de usarlo, citarlo o incorporarlo a un escrito, un abogado debe revisarlo frente a la sentencia completa.
+
+Úsela solo con sentencias publicadas por la Corte Constitucional. No suba escritos, expedientes ni documentos de clientes, ni datos personales o confidenciales. El análisis automático se ejecuta con su propia cuenta de Claude; esta página no guarda la sentencia ni la respuesta del modelo.
+
+Suba una sentencia de tutela (T) o de unificación (SU) de la Corte Constitucional que resuelva una tutela contra una providencia judicial. Puede estar en Word o en PDF. Use la versión pública y, cuando sea posible, suprima los datos de identificación de las partes.
+
+Elegir archivo
+Sentencia T-515 de 2024: 16.917 palabras leídas completas (texto pegado).
+Sin archivos seleccionados
+¿No tiene el archivo? Escriba el número de la sentencia, o pegue el enlace o el texto completo
+Ejemplo: SU-316 de 2023, T-416/18, el enlace de la sentencia o su texto completo
+
+ Continuar
+
+Entiendo que el resultado es un borrador generado con inteligencia artificial, que no constituye asesoría jurídica y que debe revisarlo un abogado antes de usarlo.
+Analizar
+El análisis usa Claude Sonnet 5.5, el modelo con el que se diseñó y probó el templet, y tarda entre uno y tres minutos. La primera vez, Claude pide permiso para usarse: acéptelo.
+
+Usar otra herramienta de IA
+Ficha de codificación: Sentencia T-515 de 2024
+Nuevo análisis
+15 de 15 criterios analizados
+16 de 16 citas encontradas en la sentencia
+4 alertas para revisar
+Determinación: cumple o no cumple en la legitimación y en los requisitos generales; configurado o no configurado en las causales específicas; no aplica cuando la sentencia indica que el criterio no corresponde al caso; no se examina cuando la sentencia no se pronuncia sobre él. Si la tutela ataca varias providencias, el criterio puede tener una fila por cada una. Nivel T: el pasaje lo dice de forma expresa. Nivel I: se infiere relacionando pasajes. Una cita «literal» aparece tal cual en la sentencia; «con diferencias de forma» coincide en palabras, pero no en puntuación, comillas o mayúsculas. Si la cita respalda la conclusión lo decide la persona: pulse «Ver en la sentencia» para leerla en su contexto.
+
+Criterio	Determinación de la Corte	Pasaje que la respalda	Nivel	Cita en la sentencia
+Requisitos generales de procedencia
+LC
+Legitimación en la causa	cumple	
+“En consecuencia, se satisface el requisito de legitimación en la causa por activa y por pasiva.”
+Consideraciones, num. 4, §39
+Ver en la sentencia
+T	Sí, literal
+RG1
+Relevancia constitucional	cumple	
+“La Sala encuentra que se presenta un debate con interés constitucional, puesto que no se trata de un asunto meramente legal o económico, e involucra la posible afectación de diferentes derechos fundamentales, prima facie derivada de una actuación de la autoridad judicial.”
+Consideraciones, num. 4, §40
+Ver en la sentencia
+T	Sí, literal
+RG2
+Subsidiariedad	cumple	
+“La Corte observa que se cumple con este presupuesto, dado que la accionante no contaba con un medio de defensa adicional a fin de cuestionar la decisión de la autoridad judicial aquí demandada”
+Consideraciones, num. 4, §41
+Ver en la sentencia
+T	Sí, literal
+RG3
+Inmediatez	cumple	
+“Por consiguiente, se satisface el principio de inmediatez.”
+Consideraciones, num. 4, §42
+Ver en la sentencia
+T	Sí, literal
+RG4
+Efecto decisivo de la irregularidad procesal	no aplica	
+“Este requisito no se concreta en este caso porque lo que se analiza es la presunta configuración de los defectos fáctico, sustantivo y de desconocimiento del precedente, y no una irregularidad en el trámite procesal.”
+Consideraciones, num. 4, §43
+Ver en la sentencia
+Alerta: Variante. La fórmula "no se concreta" no coincide con las categorías cumple / no cumple. Por eso se registra como "no aplica", con base en la razón que da la Corte. Los apartados posteriores no la tratan como un obstáculo para la procedencia (§46 y §77 parten de que se verificaron los requisitos generales).
+I	Sí, literal
+RG5
+Identificación de hechos y derechos	cumple	
+“la accionante señaló con claridad los presupuestos fácticos del caso y expuso con suficiencia las razones en las cuales sustenta la afirmación de que le fueron vulnerados sus derechos fundamentales.”
+Ver en la sentencia
+“Una vez acreditado el cumplimiento de los requisitos generales de procedencia de la acción de tutela contra providencia judicial”
+Consideraciones, num. 4, §44; num. 5, §46
+Ver en la sentencia
+I	Sí, literal
+RG6
+No es una sentencia de tutela	cumple	
+“Este requisito se cumple en el caso concreto porque, en el asunto que se examina, es evidente que la acción de tutela no se dirige contra una sentencia de tutela, sino contra una sentencia de segunda instancia proferida en un proceso ordinario de naturaleza laboral.”
+Consideraciones, num. 4, §45
+Ver en la sentencia
+T	Sí, literal
+Causales específicas de procedencia
+CE1
+Defecto orgánico	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE2
+Defecto procedimental	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE3
+Defecto fáctico	no configurado	
+“Por otro lado, respecto del defecto fáctico, la Sala encuentra que no se configuró por las razones que se exponen a continuación.”
+Ver en la sentencia
+“esta Sala encuentra que en la decisión del 2 de agosto de 2023 de la Sala Civil Familia Laboral del Tribunal Superior del Distrito Judicial de Florencia no se evidencia un defecto fáctico negativo”
+Ver en la sentencia
+“sino en que desconoció la aplicación del principio de minus petita desarrollado por la jurisprudencia de la Corte Suprema de Justicia”
+Consideraciones, num. 8.3, §§99, 101 y 103
+Ver en la sentencia
+Alerta: Recalificación. La Corte reencauza el reproche de la parte hacia los defectos sustantivo y de desconocimiento del precedente (ver §103).
+T	Sí, literal
+CE4
+Defecto material o sustantivo	configurado	
+“Por un lado, la Sala encuentra que se configuró un defecto sustantivo.”
+Ver en la sentencia
+“Así las cosas, para esta Corte el defecto se configuró porque el Tribunal desconoció el contenido del artículo 23 del Código Sustantivo del Trabajo pues pese a hallar que la accionante prestó los servicios a los demandados, que lo hizo de forma personal, al ejercer como recepcionista del hotel y que por ello se le debía cancelar una remuneración, excluyó declarar sus efectos argumentando que no tenía certeza sobre el extremo final.”
+Consideraciones, num. 8.1, §§78 y 85
+Ver en la sentencia
+Alerta: Variante. El fundamento del defecto no coincide con el alegado. Además, la parte accionante planteó la contradicción con las sentencias de la Corte Suprema citadas por el Tribunal como defecto sustantivo, y la Corte la reubica como desconocimiento del precedente (§34). En §103 la Corte cita el artículo 24 del Código Sustantivo del Trabajo y en §85 el artículo 23.
+T	Sí, literal
+CE5
+Error inducido	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE6
+Decisión sin motivación	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE7
+Desconocimiento del precedente	configurado	
+“Para la Sala, las circunstancias particulares descritas previamente frente al precedente judicial fijado por la Sala de Casación Laboral de la Corte Suprema de Justicia demuestran que el Tribunal incurrió en un defecto por desconocimiento del precedente.”
+Ver en la sentencia
+“Así las cosas, la Corte concluye que la Sala Civil Familia Laboral del Tribunal Superior del Distrito Judicial de Florencia, accionada en este trámite, incurrió en los defectos sustantivo y desconocimiento del precedente.”
+Consideraciones, num. 8.2, §§93 y 97
+Ver en la sentencia
+Alerta: Recalificación. La parte accionante no alegó expresamente esta causal. La Corte la incorpora en ejercicio del principio iura novit curia: "Si bien el accionante acude a los defectos fáctico y sustantivo, la Sala observa que su fundamentación tiene que ver también con la posible configuración del defecto por desconocimiento del precedente, lo que conlleva a adecuar el análisis bajo los lineamientos de esa causal específica, además de las otras dos mencionadas." (§34).
+T	Sí, literal
+CE8
+Violación directa de la Constitución	no se examina	Sin evidencia en la providencia.	I	Sin cita
+Decisión
+Concede el amparo al debido proceso, revoca los fallos de tutela de instancia, deja sin efectos la sentencia del tribunal y ordena dictar una nueva decisión
+“la Sala (i) revocará las decisiones de la Sala de Casación Laboral de la Corte Suprema de Justicia del 27 de noviembre de 2023, y, en segunda instancia, por la Sala de Casación Penal del 15 de febrero de 2024, por medio de las cuales se negó el amparo al debido proceso de la accionante y en su lugar, se concederá el amparo; (ii) se dejará sin efectos la sentencia ordinaria proferida en segunda instancia, por la Sala Civil Familia Laboral del Tribunal Superior del Distrito Judicial de Florencia y (iii) se le ordenará a dicha Sala que adopte una nueva decisión en el caso de la señora Doris Sánchez López de conformidad con las normas de derecho laboral y el precedente judicial de la Corte Suprema de Justicia descritos en esta providencia.” Está en la sentencia, literal
+Ver en la sentencia
+Alerta: En el §98 la Corte dice, sobre la fecha del 19 de mayo de 2014: "será esa la fecha que servirá de base para calcular las acreencias laborales respectivas". Esa indicación convive con la orden del §104 de adoptar una nueva decisión. El texto entregado no precisa cómo se relacionan.
+Reservado a la persona
+¿La Corte actuó dentro de los límites de la facultad iura novit curia al incorporar el desconocimiento del precedente como causal no alegada expresamente?
+¿Es compatible la configuración simultánea de los defectos sustantivo y de desconocimiento del precedente con la conclusión de que no hubo defecto fáctico, dado que la Corte reencauza la discusión probatoria hacia el principio minus petita?
+¿Qué alcance tiene la indicación del §98 sobre la fecha del 19 de mayo de 2014 frente a la orden de adoptar una nueva decisión?
+¿Es correcta la lectura de la Corte de que la cuantía del proceso (58 SMLMV) impedía el recurso de casación y que no se cumplían las causales del recurso extraordinario de revisión?
+¿Debe tratarse RG4 como "no aplica" o como cumplido, dada la fórmula "no se concreta" del §43?
+¿La ausencia de pronunciamiento sobre CE1, CE2, CE5, CE6 y CE8 tiene alguna consecuencia para el alcance de la decisión?
+¿El precedente de la Corte Suprema aplicado (SL905-2013 y la línea sobre condena minus petita) cumple los criterios de ratio decidendi, problema jurídico semejante y hechos equiparables que enuncia el §55?
+Copiar la ficha para Excel
+Copiar la respuesta completa
+Ver la respuesta completa del modelo
+Constancia: Claude Sonnet 5.5 de Anthropic (claude-sonnet-5-5), desde esta página, con los parámetros por defecto de la plataforma y sin reutilizar respuestas guardadas, en 0:49 min. Fecha: 5 de diciembre de 2026. Propósito: borrador de análisis documental de la procedencia, para revisión de un abogado. Instrucciones: templet v1. Sentencia: Sentencia T-515 de 2024, 16.917 palabras, analizada completa.
+
+Condiciones de uso
+Ver el templet (las instrucciones que recibe el modelo)
+Herramienta de demostración. No constituye asesoría jurídica: la valoración de cada determinación y cualquier uso del resultado corresponden a quien lo revisa.
+
+Sigue los criterios de transparencia, verificación y control humano de la Sentencia T-323 de 2024 de la Corte Constitucional y toma como referencia el Acuerdo PCSJA24-12243 de 2024 del Consejo Superior de la Judicatura.
+
+Elaborado por Mónica María Espejo Pérez, abogada, con apoyo de inteligencia artificial generativa (Claude, Anthropic). monicaespejolegal.com · abogadamonicaespejo@gmail.com
+
+Pegue primero el enlace o el texto

@@ -1,0 +1,245 @@
+Mónica Espejo, abogada especialista en propiedad intelectual y derecho informático
+Templet auditable
+Analiza tutelas contra providencias judiciales con inteligencia artificial generativa, con trazabilidad de las fuentes y verificación humana: cada determinación queda anclada a un pasaje de la sentencia y la página comprueba que ese pasaje exista.
+
+Mónica María Espejo Pérez, abogada. Propiedad intelectual, derecho digital y gobernanza de inteligencia artificial. monicaespejolegal.com
+
+Analizar una sentencia
+Esta herramienta usa inteligencia artificial generativa. La ficha la redacta un modelo de lenguaje (Claude, de Anthropic) a partir de la sentencia que usted entregue. Es un borrador de análisis documental para abogados: no es asesoría jurídica, no es un concepto y puede contener errores u omisiones. Antes de usarlo, citarlo o incorporarlo a un escrito, un abogado debe revisarlo frente a la sentencia completa.
+
+Úsela solo con sentencias publicadas por la Corte Constitucional. No suba escritos, expedientes ni documentos de clientes, ni datos personales o confidenciales. El análisis automático se ejecuta con su propia cuenta de Claude; esta página no guarda la sentencia ni la respuesta del modelo.
+
+Suba una sentencia de tutela (T) o de unificación (SU) de la Corte Constitucional que resuelva una tutela contra una providencia judicial. Puede estar en Word o en PDF. Use la versión pública y, cuando sea posible, suprima los datos de identificación de las partes.
+
+Elegir archivo
+Sentencia T-217 de 2023: 16.369 palabras leídas completas (texto pegado).
+Sin archivos seleccionados
+¿No tiene el archivo? Escriba el número de la sentencia, o pegue el enlace o el texto completo
+Ejemplo: SU-316 de 2023, T-416/18, el enlace de la sentencia o su texto completo
+
+ Continuar
+
+Entiendo que el resultado es un borrador generado con inteligencia artificial, que no constituye asesoría jurídica y que debe revisarlo un abogado antes de usarlo.
+Analizar
+El análisis usa Claude Sonnet 5.5, el modelo con el que se diseñó y probó el templet, y tarda entre uno y tres minutos. La primera vez, Claude pide permiso para usarse: acéptelo.
+
+Usar otra herramienta de IA
+Ficha de codificación: Sentencia T-217 de 2023
+Nuevo análisis
+15 de 15 criterios analizados
+30 de 30 citas encontradas en la sentencia
+12 alertas para revisar
+Determinación: cumple o no cumple en la legitimación y en los requisitos generales; configurado o no configurado en las causales específicas; no aplica cuando la sentencia indica que el criterio no corresponde al caso; no se examina cuando la sentencia no se pronuncia sobre él. Si la tutela ataca varias providencias, el criterio puede tener una fila por cada una. Nivel T: el pasaje lo dice de forma expresa. Nivel I: se infiere relacionando pasajes. Una cita «literal» aparece tal cual en la sentencia; «con diferencias de forma» coincide en palabras, pero no en puntuación, comillas o mayúsculas. Si la cita respalda la conclusión lo decide la persona: pulse «Ver en la sentencia» para leerla en su contexto.
+
+Criterio	Determinación de la Corte	Pasaje que la respalda	Nivel	Cita en la sentencia
+Requisitos generales de procedencia
+LC
+Legitimación en la causa	cumple	
+“En el caso concreto se supera el requisito de la legitimación en la causa por activa por cuanto la demanda fue presentada por el apoderado judicial de la señora Oliva López de Vargas (a quien presuntamente se le vulneraron los derechos fundamentales cuya protección se solicita en el presente trámite), tal como consta en el poder especial allegado al expediente.”
+Ver en la sentencia
+“Así mismo, se entiende acreditada la legitimación por pasiva respecto del Juzgado Segundo Civil del Circuito de Bucaramanga y de la Sala Civil-Familia del Tribunal Superior del Distrito Judicial de Bucaramanga, en tanto que fueron las autoridades judiciales que profirieron las providencias que generaron la supuesta afectación de los derechos fundamentales.”
+Consideraciones, B, numeral 56
+Ver en la sentencia
+T	Sí, literal
+RG1
+Relevancia constitucional
+Providencia atacada: Sentencia del 23 de febrero de 2021 (Sala Civil-Familia del Tribunal Superior del Distrito Judicial de Bucaramanga)
+cumple	
+“Para la Corte Constitucional, se cumple con este supuesto de relevancia respecto de los argumentos planteados en los defectos orgánico, procedimental y de violación directa a la Constitución.”
+Ver en la sentencia
+“De ahí que, la acción plantea una cuestión directamente relacionada con el goce efectivo del derecho al debido proceso en unas circunstancias concretas.”
+Consideraciones, B, numeral 74
+Ver en la sentencia
+Alerta: La Corte no vincula expresamente el análisis de relevancia con una providencia determinada. Esa vinculación resulta de relacionar el numeral 74 con los numerales 29 y 77.
+T	Sí, literal
+RG1
+Relevancia constitucional
+Providencia atacada: Auto del 7 de diciembre de 2018; Sentencia del 23 de abril de 2019; Autos del 8 y 16 de febrero de 2021
+no se examina	
+“En suma, se advierte que la acción de tutela presentada por el apoderado judicial de la señora Oliva López de Vargas es procedente para examinar la posible configuración de los defectos orgánico, procedimental absoluto y violación directa de la Constitución.”
+Consideraciones, B, numeral 77
+Ver en la sentencia
+I	Sí, literal
+RG2
+Subsidiariedad
+Providencia atacada: Auto del 7 de diciembre de 2018
+no se examina	Sin evidencia en la providencia.	I	Sin cita
+RG2
+Subsidiariedad
+Providencia atacada: Sentencia del 23 de abril de 2019 (Juzgado Segundo Civil del Circuito de Bucaramanga)
+no se examina	
+“Igualmente, este mecanismo constitucional tampoco superaba la exigencia de subsidiariedad en las pretensiones en contra de los Autos proferidos el 8 y 16 de febrero de 2016 por el Magistrado sustanciador del Tribunal Superior del Distrito Judicial de Bucaramanga del proceso ejecutivo en cuestión.”
+Síntesis de la decisión, numeral 116
+Ver en la sentencia
+Alerta: El numeral 116 afirma que la Corte encontró "subsidiariedad en la segunda" providencia (Sentencia del 23 de abril de 2019). Esto es incongruente con los numerales 59 a 61 y con el resolutivo. También se registra una errata en el pasaje, que menciona los autos como de "2016".
+I	Sí, literal
+RG2
+Subsidiariedad
+Providencia atacada: Autos del 8 y 16 de febrero de 2021 (Sala Civil-Familia del Tribunal Superior del Distrito Judicial de Bucaramanga)
+no cumple	
+“Por consiguiente, la Sala de Revisión considera que la acción de tutela no es procedente en contra de los autos del 8 y 16 de febrero de 2021.”
+Consideraciones, B, numeral 65
+Ver en la sentencia
+Alerta: La Corte examina la subsidiariedad aplicando la regla de procedencia excepcional de la tutela contra autos de trámite e interlocutorios (numeral 64).
+T	Sí, literal
+RG2
+Subsidiariedad
+Providencia atacada: Sentencia del 23 de febrero de 2021
+cumple	
+“A su turno y en lo que se refiere a la Sentencia del 23 de febrero de 2021 proferida por la Sala Civil-Familia del Tribunal Superior de Distrito Judicial de Bucaramanga, la Corte encuentra que se acredita el requisito, por cuanto se trata de una providencia proferida en segunda instancia, siendo que el accionante intentó el recurso extraordinario de casación, el cual, con providencia del 5 de abril del 2021 fue declarado improcedente por la Sala de Casación Civil-Familia de la Corte Suprema de Justicia.”
+Consideraciones, B, numeral 66
+Ver en la sentencia
+T	Sí, literal
+RG3
+Inmediatez
+Providencia atacada: Auto del 7 de diciembre de 2018
+no cumple	
+“Así las cosas, las pretensiones en contra del auto del 7 de diciembre de 2018 que negó la prejudicialidad no cumplen con el requisito de la inmediatez, toda vez que transcurrió un periodo de tiempo bastante largo (casi 3 años) en los que la accionante decidió continuar con el proceso judicial.”
+Consideraciones, B, numeral 58; resolutivo primero
+Ver en la sentencia
+Alerta: Los numerales 60 y 78 atribuyen la decisión a la "Sala Segunda de Revisión", mientras que el encabezado y el resolutivo corresponden a la Sala Cuarta de Revisión.
+T	Sí, literal
+RG3
+Inmediatez
+Providencia atacada: Sentencia del 23 de abril de 2019
+no cumple	
+“Igualmente, se considera que la acción de tutela no sería procedente respecto de las pretensiones en contra de la providencia de primera instancia del trámite en cuestión, proferida el 23 de abril de 2019 por el Juzgado Segundo Civil del Circuito de Bucaramanga.”
+Ver en la sentencia
+“DECLARAR improcedente la acción de tutela presentada a través de apoderado judicial por Oliva López de Vargas en contra de la Sentencia del 23 de abril de 2019 y de los Autos del 8 y 16 de febrero de 2021 por no cumplir con los requisitos de inmediatez y subsidiariedad, respectivamente.”
+Consideraciones, B, numerales 59 a 61; resolutivo segundo, numeral 1
+Ver en la sentencia
+Alerta: El numeral 116 atribuye a esta sentencia la subsidiariedad (véase la ficha de RG2). Los numerales 60 y 78 mencionan la "Sala Segunda de Revisión".
+I	Sí, literal
+RG3
+Inmediatez
+Providencia atacada: Autos del 8 y 16 de febrero de 2021
+cumple	
+“se advierte que se acredita el requisito de inmediatez, por cuanto no transcurrió mucho tiempo después de proferidas estas decisiones respecto del momento en que se interpuso la acción de tutela (aproximadamente 6 meses).”
+Consideraciones, B, numeral 61
+Ver en la sentencia
+T	Sí, literal
+RG3
+Inmediatez
+Providencia atacada: Sentencia del 23 de febrero de 2021
+cumple	
+“se advierte que se acredita el requisito de inmediatez, por cuanto no transcurrió mucho tiempo después de proferidas estas decisiones respecto del momento en que se interpuso la acción de tutela (aproximadamente 6 meses).”
+Consideraciones, B, numeral 61
+Ver en la sentencia
+T	Sí, literal
+RG4
+Efecto decisivo de la irregularidad procesal
+Providencia atacada: Sentencia del 23 de febrero de 2021
+cumple	
+“La Sala estima que esta exigencia se cumple, por cuanto los defectos alegados por la accionante se basan en la ocurrencia de un evento que, es determinante en la toma de la decisión judicial, como lo es que el siguiente Magistrado en turno rechace el conocimiento del caso y devolviera el expediente al Magistrado cuya ponencia había sido derrotada en la Sala Civil-Familia del Tribunal Superior de Distrito Judicial de Bucaramanga.”
+Ver en la sentencia
+“Es claro entonces para la Corte que la decisión adoptada por la Corporación judicial accionada necesariamente tendría que haber sido distinta a esa ponencia que fue derrotada.”
+Consideraciones, B, numeral 75
+Ver en la sentencia
+T	Sí, literal
+RG5
+Identificación de hechos y derechos	no se examina	Sin evidencia en la providencia.
+Alerta: El numeral 77 concluye de manera general que la tutela "es procedente" frente a los tres defectos, sin referirse expresamente a este requisito.
+I	Sin cita
+RG6
+No es una sentencia de tutela
+Providencia atacada: Sentencia del 23 de febrero de 2021
+cumple	
+“Dado que en este caso la acción de tutela no se ha interpuesto en contra de decisiones judiciales que resuelvan acciones de tutela, no profundizará en el análisis de esta causal genérica de procedibilidad.”
+Consideraciones, B, numeral 76
+Ver en la sentencia
+Alerta: La Corte declara expresamente que no profundiza en el análisis del requisito.
+I	Sí, literal
+Causales específicas de procedencia
+CE1
+Defecto orgánico
+Providencia atacada: Sentencia del 23 de febrero de 2021
+configurado	
+“A su vez, se configuró un defecto orgánico porque el magistrado José Mauricio Marín Mora había perdido la competencia para sustanciar y ser ponente de la sentencia después de que el 20 de octubre de 2020 se derrotó su proyecto de fallo.”
+Ver en la sentencia
+“De manera que, al proferir la Sentencia del 23 de febrero de 2021, carecía de competencia para tal efecto y vulneró la garantía del debido proceso.”
+Consideraciones, H, numeral 112
+Ver en la sentencia
+Alerta: En el análisis del caso concreto la Corte no se pronuncia sobre el fundamento del artículo 121 del Código General del Proceso invocado por la parte. El nombre del magistrado aparece como "Marín Roa" y como "Marín Mora" en distintos pasajes.
+T	Sí, literal
+CE2
+Defecto procedimental
+Providencia atacada: Sentencia del 23 de febrero de 2021
+configurado	
+“Esto se traduce, por una parte, en un defecto procedimental absoluto en el sentido en que se desconocieron por completo las normas que guían el proceso de aprobación de ponencias en los tribunales superiores de distrito judicial.”
+Ver en la sentencia
+“La reconformación de la Sala no permite devolver la competencia al Magistrado a quien se le derrotó la ponencia, sino que, sin importar que la Magistrada que adoptó la decisión ya se haya retirado, esa determinación adoptada por la Sala está cobijada por la garantía de la cosa juzgada.”
+Consideraciones, H, numeral 111
+Ver en la sentencia
+Alerta: El numeral 111 cita el "Acuerdo 018 de 1997", mientras que el numeral 90 se refiere al "Acuerdo No. 108 de 1997". El numeral 118 emplea la expresión "defecto procedimental absolutivo".
+T	Sí, literal
+CE3
+Defecto fáctico	no se examina	
+“En suma, se advierte que la acción de tutela presentada por el apoderado judicial de la señora Oliva López de Vargas es procedente para examinar la posible configuración de los defectos orgánico, procedimental absoluto y violación directa de la Constitución.”
+Consideraciones, B, numeral 77
+Ver en la sentencia
+I	Sí, literal
+CE4
+Defecto material o sustantivo	no se examina	
+“En suma, se advierte que la acción de tutela presentada por el apoderado judicial de la señora Oliva López de Vargas es procedente para examinar la posible configuración de los defectos orgánico, procedimental absoluto y violación directa de la Constitución.”
+Consideraciones, B, numeral 77
+Ver en la sentencia
+Alerta: El defecto "material" propuesto por la parte se refiere a los requisitos del título ejecutivo y no equivale necesariamente al defecto material o sustantivo del esquema de análisis.
+I	Sí, literal
+CE5
+Error inducido	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE6
+Decisión sin motivación	no se examina	Sin evidencia en la providencia.	I	Sin cita
+CE7
+Desconocimiento del precedente	no se examina	
+“Esta sentencia es un precedente especialmente importante en los asuntos relativos al cambio de ponente en los Tribunales Superiores de Distrito Judicial cuando un proyecto de decisión es derrotado”
+Consideraciones, G, numeral 101
+Ver en la sentencia
+Alerta: La Corte utiliza una sentencia como precedente sin declarar configurado o no configurado el desconocimiento del precedente.
+I	Sí, literal
+CE8
+Violación directa de la Constitución
+Providencia atacada: Sentencia del 23 de febrero de 2021
+configurado	
+“Ahora, tal como lo expresó de manera enfática esta Corporación en la Sentencia T-375 de 2014, el incumplimiento de estas reglas relacionadas con el trámite de aprobación de las sentencias tiene un impacto directo en la afectación del derecho fundamental al debido proceso.”
+Ver en la sentencia
+“Por esta razón, la Sala de Revisión también considera que se presentó un defecto por violación directa de la Constitución.”
+Consideraciones, H, numeral 113
+Ver en la sentencia
+Alerta: El numeral 110 cita "T-374 de 2014" y los numerales 113 y 118 citan "T-375 de 2014".
+T	Sí, literal
+Decisión
+“PRIMERO. CONFIRMAR PARCIALMENTE las sentencias del 20 de octubre de 2021 proferida en segunda instancia por la Sala de Casación Laboral de la Corte Suprema de Justicia y el 1 de septiembre de 2021 por la Sala de Casación Civil de la misma Corporación en el sentido de declarar improcedente la acción de tutela por las pretensiones dirigidas en contra del Auto del 7 de diciembre de 2018.” Está en la sentencia, literal
+Ver en la sentencia
+“SEGUNDO. REVOCAR las sentencias del 20 de octubre de 2021 proferida en segunda instancia por la Sala de Casación Laboral de la Corte Suprema de Justicia y el 1 de septiembre de 2021 por la Sala de Casación Civil de la misma Corporación en la decisión del resto de pretensiones y, en su lugar:” Está en la sentencia, literal
+Ver en la sentencia
+“1) DECLARAR improcedente la acción de tutela presentada a través de apoderado judicial por Oliva López de Vargas en contra de la Sentencia del 23 de abril de 2019 y de los Autos del 8 y 16 de febrero de 2021 por no cumplir con los requisitos de inmediatez y subsidiariedad, respectivamente.” Está en la sentencia, literal
+Ver en la sentencia
+“2) CONCEDER el amparo del derecho al debido proceso de la señora Oliva López, quien obró a través de su apoderado judicial, en relación con las pretensiones en contra de la Sentencia del 23 de febrero de 2021.” Está en la sentencia, literal
+Ver en la sentencia
+“TERCERO. DEJAR SIN EFECTOS la Sentencia del 23 de febrero de 2021 proferida por la Sala Civil-Familia del Tribunal Superior del Distrito Judicial, y, en consecuencia, ORDENAR a la misma autoridad judicial que profiera una nueva decisión con fundamento en la decisión adoptada por la Sala en audiencia del 20 de octubre de 2020, tomando en consideración los fundamentos de esta providencia.” Está en la sentencia, literal
+Ver en la sentencia
+Alerta: El numeral 119 de la síntesis habla de "revocar la Sentencia del 23 de febrero de 2021", mientras que el resolutivo tercero la deja "sin efectos". El numeral 114 precisa que el nuevo fallo no puede fundarse en la ratio de la ponencia derrotada y que debe proferirlo el despacho que correspondía a la entonces magistrada Neyla Trinidad Ortiz Ribero. El resolutivo tercero no contiene esa precisión.
+Reservado a la persona
+¿Cuál es el criterio correcto de improcedencia frente a la Sentencia del 23 de abril de 2019: la inmediatez (numerales 59 a 61 y resolutivo) o la subsidiariedad (numeral 116)?
+¿Debe considerarse cumplido el RG5, pese a que la Corte no lo examinó de forma expresa?
+¿Debe tratarse el RG6 como "cumple" o como "no aplica", dado que la Corte declaró que no profundizaría en el análisis?
+¿El uso de las Sentencias T-1087 de 2003 y T-375 de 2014 como fundamento equivale a algún pronunciamiento sobre el desconocimiento del precedente (CE7), o solo sustenta los defectos CE1, CE2 y CE8?
+¿Qué relevancia tiene que la Corte no se pronuncie sobre la alegación de pérdida de competencia por el artículo 121 del Código General del Proceso al configurar el defecto orgánico?
+¿Cómo debe leerse la diferencia entre el numeral 114 y el resolutivo tercero respecto del despacho que debe proferir el nuevo fallo y de la ratio que debe seguirse?
+¿Cómo deben tratarse las erratas de la providencia (Acuerdo 018 y 108 de 1997, T-374 y T-375 de 2014, "Sala Segunda de Revisión", "2016", Marín Roa y Marín Mora) en la ficha de la sentencia?
+¿Qué incidencia tiene el salvamento parcial de voto, cuyo contenido no está en el texto entregado?
+¿Fue acertado que la Corte examinara la relevancia constitucional y la irregularidad decisiva solo frente a los defectos orgánico, procedimental y de violación directa?
+Copiar la ficha para Excel
+Copiar la respuesta completa
+Ver la respuesta completa del modelo
+Constancia: Claude Sonnet 5.5 de Anthropic (claude-sonnet-5-5), desde esta página, con los parámetros por defecto de la plataforma y sin reutilizar respuestas guardadas, en 1:37 min. Fecha: 5 de diciembre de 2026. Propósito: borrador de análisis documental de la procedencia, para revisión de un abogado. Instrucciones: templet v1. Sentencia: Sentencia T-217 de 2023, 16.369 palabras, analizada completa.
+
+Condiciones de uso
+Ver el templet (las instrucciones que recibe el modelo)
+Herramienta de demostración. No constituye asesoría jurídica: la valoración de cada determinación y cualquier uso del resultado corresponden a quien lo revisa.
+
+Sigue los criterios de transparencia, verificación y control humano de la Sentencia T-323 de 2024 de la Corte Constitucional y toma como referencia el Acuerdo PCSJA24-12243 de 2024 del Consejo Superior de la Judicatura.
+
+Elaborado por Mónica María Espejo Pérez, abogada, con apoyo de inteligencia artificial generativa (Claude, Anthropic). monicaespejolegal.com · abogadamonicaespejo@gmail.com
+
+Pegue primero el enlace o el texto
